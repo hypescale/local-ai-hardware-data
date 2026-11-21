@@ -1,0 +1,17 @@
+{
+  "generated": "2026-11-21",
+  "commit": "d2602fe",
+  "hardware": 61,
+  "models": 28,
+  "fitRows": 3416,
+  "settings": [
+    {
+      "quant": "q4_k_m",
+      "context": 8192
+    },
+    {
+      "quant": "q8_0",
+      "context": 32768
+    }
+  ]
+}

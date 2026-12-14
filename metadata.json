@@ -1,9 +1,9 @@
 {
-  "generated": "2026-11-21",
-  "commit": "d2602fe",
-  "hardware": 61,
+  "generated": "2026-12-14",
+  "commit": "471f951",
+  "hardware": 66,
   "models": 28,
-  "fitRows": 3416,
+  "fitRows": 3696,
   "settings": [
     {
       "quant": "q4_k_m",

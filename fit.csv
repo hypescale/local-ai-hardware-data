@@ -27,6 +27,7 @@ llama-3-1-8b,hp-z2-mini-g1a,Q4_K_M,8192,6.5,4.5,1,fits,false,21.5,34.5,43.1
 llama-3-1-8b,corsair-ai-workstation-300,Q4_K_M,8192,6.5,4.5,1,fits,false,21.5,34.5,43.1
 llama-3-1-8b,bosgame-m5,Q4_K_M,8192,6.5,4.5,1,fits,false,21.5,34.5,43.1
 llama-3-1-8b,framework-desktop-395-128gb,Q4_K_M,8192,6.5,4.5,1,fits,false,21.5,34.5,43.1
+llama-3-1-8b,framework-desktop-395-64gb,Q4_K_M,8192,6.5,4.5,1,fits,false,21.5,34.5,43.1
 llama-3-1-8b,dell-pro-max-gb10,Q4_K_M,8192,6.5,4.5,1,fits,false,23,36.8,45.9
 llama-3-1-8b,lenovo-thinkstation-pgx,Q4_K_M,8192,6.5,4.5,1,fits,false,23,36.8,45.9
 llama-3-1-8b,msi-edgexpert,Q4_K_M,8192,6.5,4.5,1,fits,false,23,36.8,45.9
@@ -41,6 +42,10 @@ llama-3-1-8b,minisforum-ms-s1-max-p495,Q4_K_M,8192,6.5,4.5,1,fits,false,,,
 llama-3-1-8b,minisforum-ms-s1-max-64gb,Q4_K_M,8192,6.5,4.5,1,fits,false,,,
 llama-3-1-8b,radeon-rx-9070,Q4_K_M,8192,6.5,4.5,1,fits,false,53.9,86.2,107.7
 llama-3-1-8b,radeon-rx-9060-xt-16gb,Q4_K_M,8192,6.5,4.5,1,fits,false,26.9,43.1,53.9
+llama-3-1-8b,dell-creator-edition-desktop,Q4_K_M,8192,6.5,4.5,1,fits,false,,,
+llama-3-1-8b,rtx-pro-5500-blackwell,Q4_K_M,8192,6.5,4.5,1,fits,false,117.6,188.2,235.3
+llama-3-1-8b,rtx-pro-2000-blackwell,Q4_K_M,8192,6.5,4.5,1,fits,false,24.2,38.8,48.5
+llama-3-1-8b,radeon-ai-pro-r9600,Q4_K_M,8192,6.5,4.5,1,fits,false,53.9,86.2,107.7
 llama-3-1-8b,rtx-3060-12gb,Q4_K_M,8192,6.5,4.5,1,fits,false,30.3,48.5,60.6
 llama-3-1-8b,rtx-3080-10gb,Q4_K_M,8192,6.5,4.5,1,fits,false,64,102.3,127.9
 llama-3-1-8b,rtx-3090,Q4_K_M,8192,6.5,4.5,1,fits,false,78.8,126,157.5
@@ -88,6 +93,7 @@ llama-3-3-70b,hp-z2-mini-g1a,Q4_K_M,8192,43.3,39.8,2.5,fits,false,2.8,4.5,5.6
 llama-3-3-70b,corsair-ai-workstation-300,Q4_K_M,8192,43.3,39.8,2.5,fits,false,2.8,4.5,5.6
 llama-3-3-70b,bosgame-m5,Q4_K_M,8192,43.3,39.8,2.5,fits,false,2.8,4.5,5.6
 llama-3-3-70b,framework-desktop-395-128gb,Q4_K_M,8192,43.3,39.8,2.5,fits,false,2.8,4.5,5.6
+llama-3-3-70b,framework-desktop-395-64gb,Q4_K_M,8192,43.3,39.8,2.5,fits,false,2.8,4.5,5.6
 llama-3-3-70b,dell-pro-max-gb10,Q4_K_M,8192,43.3,39.8,2.5,fits,false,3,4.8,6
 llama-3-3-70b,lenovo-thinkstation-pgx,Q4_K_M,8192,43.3,39.8,2.5,fits,false,3,4.8,6
 llama-3-3-70b,msi-edgexpert,Q4_K_M,8192,43.3,39.8,2.5,fits,false,3,4.8,6
@@ -102,6 +108,10 @@ llama-3-3-70b,minisforum-ms-s1-max-p495,Q4_K_M,8192,43.3,39.8,2.5,fits,false,,,
 llama-3-3-70b,minisforum-ms-s1-max-64gb,Q4_K_M,8192,43.3,39.8,2.5,fits,false,,,
 llama-3-3-70b,radeon-rx-9070,Q4_K_M,8192,43.3,39.8,2.5,needs-offload,false,,,
 llama-3-3-70b,radeon-rx-9060-xt-16gb,Q4_K_M,8192,43.3,39.8,2.5,needs-offload,false,,,
+llama-3-3-70b,dell-creator-edition-desktop,Q4_K_M,8192,43.3,39.8,2.5,fits,false,,,
+llama-3-3-70b,rtx-pro-5500-blackwell,Q4_K_M,8192,43.3,39.8,2.5,fits,false,15.4,24.6,30.8
+llama-3-3-70b,rtx-pro-2000-blackwell,Q4_K_M,8192,43.3,39.8,2.5,needs-offload,false,,,
+llama-3-3-70b,radeon-ai-pro-r9600,Q4_K_M,8192,43.3,39.8,2.5,needs-offload,false,,,
 llama-3-3-70b,rtx-3060-12gb,Q4_K_M,8192,43.3,39.8,2.5,needs-offload,false,,,
 llama-3-3-70b,rtx-3080-10gb,Q4_K_M,8192,43.3,39.8,2.5,needs-offload,false,,,
 llama-3-3-70b,rtx-3090,Q4_K_M,8192,43.3,39.8,2.5,needs-offload,false,,,
@@ -149,6 +159,7 @@ qwen3-8b,hp-z2-mini-g1a,Q4_K_M,8192,6.8,4.6,1.1,fits,false,20.7,33.1,41.4
 qwen3-8b,corsair-ai-workstation-300,Q4_K_M,8192,6.8,4.6,1.1,fits,false,20.7,33.1,41.4
 qwen3-8b,bosgame-m5,Q4_K_M,8192,6.8,4.6,1.1,fits,false,20.7,33.1,41.4
 qwen3-8b,framework-desktop-395-128gb,Q4_K_M,8192,6.8,4.6,1.1,fits,false,20.7,33.1,41.4
+qwen3-8b,framework-desktop-395-64gb,Q4_K_M,8192,6.8,4.6,1.1,fits,false,20.7,33.1,41.4
 qwen3-8b,dell-pro-max-gb10,Q4_K_M,8192,6.8,4.6,1.1,fits,false,22.1,35.3,44.2
 qwen3-8b,lenovo-thinkstation-pgx,Q4_K_M,8192,6.8,4.6,1.1,fits,false,22.1,35.3,44.2
 qwen3-8b,msi-edgexpert,Q4_K_M,8192,6.8,4.6,1.1,fits,false,22.1,35.3,44.2
@@ -163,6 +174,10 @@ qwen3-8b,minisforum-ms-s1-max-p495,Q4_K_M,8192,6.8,4.6,1.1,fits,false,,,
 qwen3-8b,minisforum-ms-s1-max-64gb,Q4_K_M,8192,6.8,4.6,1.1,fits,false,,,
 qwen3-8b,radeon-rx-9070,Q4_K_M,8192,6.8,4.6,1.1,fits,false,51.8,82.9,103.6
 qwen3-8b,radeon-rx-9060-xt-16gb,Q4_K_M,8192,6.8,4.6,1.1,fits,false,25.9,41.4,51.8
+qwen3-8b,dell-creator-edition-desktop,Q4_K_M,8192,6.8,4.6,1.1,fits,false,,,
+qwen3-8b,rtx-pro-5500-blackwell,Q4_K_M,8192,6.8,4.6,1.1,fits,false,113.1,181,226.2
+qwen3-8b,rtx-pro-2000-blackwell,Q4_K_M,8192,6.8,4.6,1.1,fits,false,23.3,37.3,46.6
+qwen3-8b,radeon-ai-pro-r9600,Q4_K_M,8192,6.8,4.6,1.1,fits,false,51.8,82.9,103.6
 qwen3-8b,rtx-3060-12gb,Q4_K_M,8192,6.8,4.6,1.1,fits,false,29.1,46.6,58.3
 qwen3-8b,rtx-3080-10gb,Q4_K_M,8192,6.8,4.6,1.1,fits,false,61.5,98.4,123
 qwen3-8b,rtx-3090,Q4_K_M,8192,6.8,4.6,1.1,fits,false,75.7,121.2,151.5
@@ -210,6 +225,7 @@ qwen3-32b,hp-z2-mini-g1a,Q4_K_M,8192,21.5,18.5,2,fits,false,5.8,9.3,11.6
 qwen3-32b,corsair-ai-workstation-300,Q4_K_M,8192,21.5,18.5,2,fits,false,5.8,9.3,11.6
 qwen3-32b,bosgame-m5,Q4_K_M,8192,21.5,18.5,2,fits,false,5.8,9.3,11.6
 qwen3-32b,framework-desktop-395-128gb,Q4_K_M,8192,21.5,18.5,2,fits,false,5.8,9.3,11.6
+qwen3-32b,framework-desktop-395-64gb,Q4_K_M,8192,21.5,18.5,2,fits,false,5.8,9.3,11.6
 qwen3-32b,dell-pro-max-gb10,Q4_K_M,8192,21.5,18.5,2,fits,false,6.2,9.9,12.4
 qwen3-32b,lenovo-thinkstation-pgx,Q4_K_M,8192,21.5,18.5,2,fits,false,6.2,9.9,12.4
 qwen3-32b,msi-edgexpert,Q4_K_M,8192,21.5,18.5,2,fits,false,6.2,9.9,12.4
@@ -224,6 +240,10 @@ qwen3-32b,minisforum-ms-s1-max-p495,Q4_K_M,8192,21.5,18.5,2,fits,false,,,
 qwen3-32b,minisforum-ms-s1-max-64gb,Q4_K_M,8192,21.5,18.5,2,fits,false,,,
 qwen3-32b,radeon-rx-9070,Q4_K_M,8192,21.5,18.5,2,needs-offload,false,,,
 qwen3-32b,radeon-rx-9060-xt-16gb,Q4_K_M,8192,21.5,18.5,2,needs-offload,false,,,
+qwen3-32b,dell-creator-edition-desktop,Q4_K_M,8192,21.5,18.5,2,fits,false,,,
+qwen3-32b,rtx-pro-5500-blackwell,Q4_K_M,8192,21.5,18.5,2,fits,false,31.7,50.8,63.5
+qwen3-32b,rtx-pro-2000-blackwell,Q4_K_M,8192,21.5,18.5,2,needs-offload,false,,,
+qwen3-32b,radeon-ai-pro-r9600,Q4_K_M,8192,21.5,18.5,2,fits,false,14.5,23.2,29
 qwen3-32b,rtx-3060-12gb,Q4_K_M,8192,21.5,18.5,2,needs-offload,false,,,
 qwen3-32b,rtx-3080-10gb,Q4_K_M,8192,21.5,18.5,2,needs-offload,false,,,
 qwen3-32b,rtx-3090,Q4_K_M,8192,21.5,18.5,2,fits,false,21.2,34,42.5
@@ -271,6 +291,7 @@ qwen3-30b-a3b,hp-z2-mini-g1a,Q4_K_M,8192,19,17.2,0.8,fits,false,13.7,31.9,91.2
 qwen3-30b-a3b,corsair-ai-workstation-300,Q4_K_M,8192,19,17.2,0.8,fits,false,13.7,31.9,91.2
 qwen3-30b-a3b,bosgame-m5,Q4_K_M,8192,19,17.2,0.8,fits,false,13.7,31.9,91.2
 qwen3-30b-a3b,framework-desktop-395-128gb,Q4_K_M,8192,19,17.2,0.8,fits,false,13.7,31.9,91.2
+qwen3-30b-a3b,framework-desktop-395-64gb,Q4_K_M,8192,19,17.2,0.8,fits,false,13.7,31.9,91.2
 qwen3-30b-a3b,dell-pro-max-gb10,Q4_K_M,8192,19,17.2,0.8,fits,false,14.6,34.1,97.3
 qwen3-30b-a3b,lenovo-thinkstation-pgx,Q4_K_M,8192,19,17.2,0.8,fits,false,14.6,34.1,97.3
 qwen3-30b-a3b,msi-edgexpert,Q4_K_M,8192,19,17.2,0.8,fits,false,14.6,34.1,97.3
@@ -285,6 +306,10 @@ qwen3-30b-a3b,minisforum-ms-s1-max-p495,Q4_K_M,8192,19,17.2,0.8,fits,false,,,
 qwen3-30b-a3b,minisforum-ms-s1-max-64gb,Q4_K_M,8192,19,17.2,0.8,fits,false,,,
 qwen3-30b-a3b,radeon-rx-9070,Q4_K_M,8192,19,17.2,0.8,needs-offload,false,,,
 qwen3-30b-a3b,radeon-rx-9060-xt-16gb,Q4_K_M,8192,19,17.2,0.8,needs-offload,false,,,
+qwen3-30b-a3b,dell-creator-edition-desktop,Q4_K_M,8192,19,17.2,0.8,fits,false,,,
+qwen3-30b-a3b,rtx-pro-5500-blackwell,Q4_K_M,8192,19,17.2,0.8,fits,false,74.7,174.4,498.2
+qwen3-30b-a3b,rtx-pro-2000-blackwell,Q4_K_M,8192,19,17.2,0.8,needs-offload,false,,,
+qwen3-30b-a3b,radeon-ai-pro-r9600,Q4_K_M,8192,19,17.2,0.8,fits,false,34.2,79.8,228.1
 qwen3-30b-a3b,rtx-3060-12gb,Q4_K_M,8192,19,17.2,0.8,needs-offload,false,,,
 qwen3-30b-a3b,rtx-3080-10gb,Q4_K_M,8192,19,17.2,0.8,needs-offload,false,,,
 qwen3-30b-a3b,rtx-3090,Q4_K_M,8192,19,17.2,0.8,fits,false,50,116.8,333.6
@@ -332,6 +357,7 @@ qwen3-235b-a22b,hp-z2-mini-g1a,Q4_K_M,8192,135.2,132.7,1.5,does-not-fit,false,,,
 qwen3-235b-a22b,corsair-ai-workstation-300,Q4_K_M,8192,135.2,132.7,1.5,does-not-fit,false,,,
 qwen3-235b-a22b,bosgame-m5,Q4_K_M,8192,135.2,132.7,1.5,does-not-fit,false,,,
 qwen3-235b-a22b,framework-desktop-395-128gb,Q4_K_M,8192,135.2,132.7,1.5,does-not-fit,false,,,
+qwen3-235b-a22b,framework-desktop-395-64gb,Q4_K_M,8192,135.2,132.7,1.5,does-not-fit,false,,,
 qwen3-235b-a22b,dell-pro-max-gb10,Q4_K_M,8192,135.2,132.7,1.5,does-not-fit,false,,,
 qwen3-235b-a22b,lenovo-thinkstation-pgx,Q4_K_M,8192,135.2,132.7,1.5,does-not-fit,false,,,
 qwen3-235b-a22b,msi-edgexpert,Q4_K_M,8192,135.2,132.7,1.5,does-not-fit,false,,,
@@ -346,6 +372,10 @@ qwen3-235b-a22b,minisforum-ms-s1-max-p495,Q4_K_M,8192,135.2,132.7,1.5,fits,false
 qwen3-235b-a22b,minisforum-ms-s1-max-64gb,Q4_K_M,8192,135.2,132.7,1.5,does-not-fit,false,,,
 qwen3-235b-a22b,radeon-rx-9070,Q4_K_M,8192,135.2,132.7,1.5,needs-offload,false,,,
 qwen3-235b-a22b,radeon-rx-9060-xt-16gb,Q4_K_M,8192,135.2,132.7,1.5,needs-offload,false,,,
+qwen3-235b-a22b,dell-creator-edition-desktop,Q4_K_M,8192,135.2,132.7,1.5,does-not-fit,false,,,
+qwen3-235b-a22b,rtx-pro-5500-blackwell,Q4_K_M,8192,135.2,132.7,1.5,needs-offload,false,,,
+qwen3-235b-a22b,rtx-pro-2000-blackwell,Q4_K_M,8192,135.2,132.7,1.5,needs-offload,false,,,
+qwen3-235b-a22b,radeon-ai-pro-r9600,Q4_K_M,8192,135.2,132.7,1.5,needs-offload,false,,,
 qwen3-235b-a22b,rtx-3060-12gb,Q4_K_M,8192,135.2,132.7,1.5,needs-offload,false,,,
 qwen3-235b-a22b,rtx-3080-10gb,Q4_K_M,8192,135.2,132.7,1.5,needs-offload,false,,,
 qwen3-235b-a22b,rtx-3090,Q4_K_M,8192,135.2,132.7,1.5,needs-offload,false,,,
@@ -393,6 +423,7 @@ gpt-oss-20b,hp-z2-mini-g1a,Q4_K_M,8192,13,11.9,0.2,fits,false,16.1,37.5,107.2
 gpt-oss-20b,corsair-ai-workstation-300,Q4_K_M,8192,13,11.9,0.2,fits,false,16.1,37.5,107.2
 gpt-oss-20b,bosgame-m5,Q4_K_M,8192,13,11.9,0.2,fits,false,16.1,37.5,107.2
 gpt-oss-20b,framework-desktop-395-128gb,Q4_K_M,8192,13,11.9,0.2,fits,false,16.1,37.5,107.2
+gpt-oss-20b,framework-desktop-395-64gb,Q4_K_M,8192,13,11.9,0.2,fits,false,16.1,37.5,107.2
 gpt-oss-20b,dell-pro-max-gb10,Q4_K_M,8192,13,11.9,0.2,fits,false,17.2,40,114.4
 gpt-oss-20b,lenovo-thinkstation-pgx,Q4_K_M,8192,13,11.9,0.2,fits,false,17.2,40,114.4
 gpt-oss-20b,msi-edgexpert,Q4_K_M,8192,13,11.9,0.2,fits,false,17.2,40,114.4
@@ -407,6 +438,10 @@ gpt-oss-20b,minisforum-ms-s1-max-p495,Q4_K_M,8192,13,11.9,0.2,fits,false,,,
 gpt-oss-20b,minisforum-ms-s1-max-64gb,Q4_K_M,8192,13,11.9,0.2,fits,false,,,
 gpt-oss-20b,radeon-rx-9070,Q4_K_M,8192,13,11.9,0.2,fits,false,40.2,93.8,268.1
 gpt-oss-20b,radeon-rx-9060-xt-16gb,Q4_K_M,8192,13,11.9,0.2,fits,false,20.1,46.9,134.1
+gpt-oss-20b,dell-creator-edition-desktop,Q4_K_M,8192,13,11.9,0.2,fits,false,,,
+gpt-oss-20b,rtx-pro-5500-blackwell,Q4_K_M,8192,13,11.9,0.2,fits,false,87.9,205,585.7
+gpt-oss-20b,rtx-pro-2000-blackwell,Q4_K_M,8192,13,11.9,0.2,fits,false,18.1,42.2,120.7
+gpt-oss-20b,radeon-ai-pro-r9600,Q4_K_M,8192,13,11.9,0.2,fits,false,40.2,93.8,268.1
 gpt-oss-20b,rtx-3060-12gb,Q4_K_M,8192,13,11.9,0.2,needs-offload,false,,,
 gpt-oss-20b,rtx-3080-10gb,Q4_K_M,8192,13,11.9,0.2,needs-offload,false,,,
 gpt-oss-20b,rtx-3090,Q4_K_M,8192,13,11.9,0.2,fits,false,58.8,137.2,392.1
@@ -454,6 +489,7 @@ gpt-oss-120b,hp-z2-mini-g1a,Q4_K_M,8192,67.3,66.1,0.3,fits,false,11.3,26.4,75.3
 gpt-oss-120b,corsair-ai-workstation-300,Q4_K_M,8192,67.3,66.1,0.3,fits,false,11.3,26.4,75.3
 gpt-oss-120b,bosgame-m5,Q4_K_M,8192,67.3,66.1,0.3,fits,false,11.3,26.4,75.3
 gpt-oss-120b,framework-desktop-395-128gb,Q4_K_M,8192,67.3,66.1,0.3,fits,false,11.3,26.4,75.3
+gpt-oss-120b,framework-desktop-395-64gb,Q4_K_M,8192,67.3,66.1,0.3,does-not-fit,false,,,
 gpt-oss-120b,dell-pro-max-gb10,Q4_K_M,8192,67.3,66.1,0.3,fits,false,12,28.1,80.3
 gpt-oss-120b,lenovo-thinkstation-pgx,Q4_K_M,8192,67.3,66.1,0.3,fits,false,12,28.1,80.3
 gpt-oss-120b,msi-edgexpert,Q4_K_M,8192,67.3,66.1,0.3,fits,false,12,28.1,80.3
@@ -468,6 +504,10 @@ gpt-oss-120b,minisforum-ms-s1-max-p495,Q4_K_M,8192,67.3,66.1,0.3,fits,false,,,
 gpt-oss-120b,minisforum-ms-s1-max-64gb,Q4_K_M,8192,67.3,66.1,0.3,does-not-fit,false,,,
 gpt-oss-120b,radeon-rx-9070,Q4_K_M,8192,67.3,66.1,0.3,needs-offload,false,,,
 gpt-oss-120b,radeon-rx-9060-xt-16gb,Q4_K_M,8192,67.3,66.1,0.3,needs-offload,false,,,
+gpt-oss-120b,dell-creator-edition-desktop,Q4_K_M,8192,67.3,66.1,0.3,fits,false,,,
+gpt-oss-120b,rtx-pro-5500-blackwell,Q4_K_M,8192,67.3,66.1,0.3,fits,false,61.7,144,411.3
+gpt-oss-120b,rtx-pro-2000-blackwell,Q4_K_M,8192,67.3,66.1,0.3,needs-offload,false,,,
+gpt-oss-120b,radeon-ai-pro-r9600,Q4_K_M,8192,67.3,66.1,0.3,needs-offload,false,,,
 gpt-oss-120b,rtx-3060-12gb,Q4_K_M,8192,67.3,66.1,0.3,needs-offload,false,,,
 gpt-oss-120b,rtx-3080-10gb,Q4_K_M,8192,67.3,66.1,0.3,needs-offload,false,,,
 gpt-oss-120b,rtx-3090,Q4_K_M,8192,67.3,66.1,0.3,needs-offload,false,,,
@@ -515,6 +555,7 @@ gemma-3-27b,hp-z2-mini-g1a,Q4_K_M,8192,17.5,15.5,1,fits,false,7.2,11.5,14.4
 gemma-3-27b,corsair-ai-workstation-300,Q4_K_M,8192,17.5,15.5,1,fits,false,7.2,11.5,14.4
 gemma-3-27b,bosgame-m5,Q4_K_M,8192,17.5,15.5,1,fits,false,7.2,11.5,14.4
 gemma-3-27b,framework-desktop-395-128gb,Q4_K_M,8192,17.5,15.5,1,fits,false,7.2,11.5,14.4
+gemma-3-27b,framework-desktop-395-64gb,Q4_K_M,8192,17.5,15.5,1,fits,false,7.2,11.5,14.4
 gemma-3-27b,dell-pro-max-gb10,Q4_K_M,8192,17.5,15.5,1,fits,false,7.7,12.3,15.4
 gemma-3-27b,lenovo-thinkstation-pgx,Q4_K_M,8192,17.5,15.5,1,fits,false,7.7,12.3,15.4
 gemma-3-27b,msi-edgexpert,Q4_K_M,8192,17.5,15.5,1,fits,false,7.7,12.3,15.4
@@ -529,6 +570,10 @@ gemma-3-27b,minisforum-ms-s1-max-p495,Q4_K_M,8192,17.5,15.5,1,fits,false,,,
 gemma-3-27b,minisforum-ms-s1-max-64gb,Q4_K_M,8192,17.5,15.5,1,fits,false,,,
 gemma-3-27b,radeon-rx-9070,Q4_K_M,8192,17.5,15.5,1,needs-offload,false,,,
 gemma-3-27b,radeon-rx-9060-xt-16gb,Q4_K_M,8192,17.5,15.5,1,needs-offload,false,,,
+gemma-3-27b,dell-creator-edition-desktop,Q4_K_M,8192,17.5,15.5,1,fits,false,,,
+gemma-3-27b,rtx-pro-5500-blackwell,Q4_K_M,8192,17.5,15.5,1,fits,false,39.4,63.1,78.8
+gemma-3-27b,rtx-pro-2000-blackwell,Q4_K_M,8192,17.5,15.5,1,needs-offload,false,,,
+gemma-3-27b,radeon-ai-pro-r9600,Q4_K_M,8192,17.5,15.5,1,fits,false,18,28.9,36.1
 gemma-3-27b,rtx-3060-12gb,Q4_K_M,8192,17.5,15.5,1,needs-offload,false,,,
 gemma-3-27b,rtx-3080-10gb,Q4_K_M,8192,17.5,15.5,1,needs-offload,false,,,
 gemma-3-27b,rtx-3090,Q4_K_M,8192,17.5,15.5,1,fits,false,26.4,42.2,52.8
@@ -576,6 +621,7 @@ deepseek-v3,hp-z2-mini-g1a,Q4_K_M,8192,380.4,378.9,0.5,does-not-fit,false,,,
 deepseek-v3,corsair-ai-workstation-300,Q4_K_M,8192,380.4,378.9,0.5,does-not-fit,false,,,
 deepseek-v3,bosgame-m5,Q4_K_M,8192,380.4,378.9,0.5,does-not-fit,false,,,
 deepseek-v3,framework-desktop-395-128gb,Q4_K_M,8192,380.4,378.9,0.5,does-not-fit,false,,,
+deepseek-v3,framework-desktop-395-64gb,Q4_K_M,8192,380.4,378.9,0.5,does-not-fit,false,,,
 deepseek-v3,dell-pro-max-gb10,Q4_K_M,8192,380.4,378.9,0.5,does-not-fit,false,,,
 deepseek-v3,lenovo-thinkstation-pgx,Q4_K_M,8192,380.4,378.9,0.5,does-not-fit,false,,,
 deepseek-v3,msi-edgexpert,Q4_K_M,8192,380.4,378.9,0.5,does-not-fit,false,,,
@@ -590,6 +636,10 @@ deepseek-v3,minisforum-ms-s1-max-p495,Q4_K_M,8192,380.4,378.9,0.5,does-not-fit,f
 deepseek-v3,minisforum-ms-s1-max-64gb,Q4_K_M,8192,380.4,378.9,0.5,does-not-fit,false,,,
 deepseek-v3,radeon-rx-9070,Q4_K_M,8192,380.4,378.9,0.5,needs-offload,false,,,
 deepseek-v3,radeon-rx-9060-xt-16gb,Q4_K_M,8192,380.4,378.9,0.5,needs-offload,false,,,
+deepseek-v3,dell-creator-edition-desktop,Q4_K_M,8192,380.4,378.9,0.5,does-not-fit,false,,,
+deepseek-v3,rtx-pro-5500-blackwell,Q4_K_M,8192,380.4,378.9,0.5,needs-offload,false,,,
+deepseek-v3,rtx-pro-2000-blackwell,Q4_K_M,8192,380.4,378.9,0.5,needs-offload,false,,,
+deepseek-v3,radeon-ai-pro-r9600,Q4_K_M,8192,380.4,378.9,0.5,needs-offload,false,,,
 deepseek-v3,rtx-3060-12gb,Q4_K_M,8192,380.4,378.9,0.5,needs-offload,false,,,
 deepseek-v3,rtx-3080-10gb,Q4_K_M,8192,380.4,378.9,0.5,needs-offload,false,,,
 deepseek-v3,rtx-3090,Q4_K_M,8192,380.4,378.9,0.5,needs-offload,false,,,
@@ -637,6 +687,7 @@ kimi-k2-5,hp-z2-mini-g1a,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
 kimi-k2-5,corsair-ai-workstation-300,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
 kimi-k2-5,bosgame-m5,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
 kimi-k2-5,framework-desktop-395-128gb,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
+kimi-k2-5,framework-desktop-395-64gb,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
 kimi-k2-5,dell-pro-max-gb10,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
 kimi-k2-5,lenovo-thinkstation-pgx,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
 kimi-k2-5,msi-edgexpert,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
@@ -651,6 +702,10 @@ kimi-k2-5,minisforum-ms-s1-max-p495,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,fal
 kimi-k2-5,minisforum-ms-s1-max-64gb,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
 kimi-k2-5,radeon-rx-9070,Q4_K_M,8192,566.2,564.6,0.5,needs-offload,false,,,
 kimi-k2-5,radeon-rx-9060-xt-16gb,Q4_K_M,8192,566.2,564.6,0.5,needs-offload,false,,,
+kimi-k2-5,dell-creator-edition-desktop,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
+kimi-k2-5,rtx-pro-5500-blackwell,Q4_K_M,8192,566.2,564.6,0.5,needs-offload,false,,,
+kimi-k2-5,rtx-pro-2000-blackwell,Q4_K_M,8192,566.2,564.6,0.5,needs-offload,false,,,
+kimi-k2-5,radeon-ai-pro-r9600,Q4_K_M,8192,566.2,564.6,0.5,needs-offload,false,,,
 kimi-k2-5,rtx-3060-12gb,Q4_K_M,8192,566.2,564.6,0.5,needs-offload,false,,,
 kimi-k2-5,rtx-3080-10gb,Q4_K_M,8192,566.2,564.6,0.5,needs-offload,false,,,
 kimi-k2-5,rtx-3090,Q4_K_M,8192,566.2,564.6,0.5,needs-offload,false,,,
@@ -698,6 +753,7 @@ kimi-k2-6,hp-z2-mini-g1a,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
 kimi-k2-6,corsair-ai-workstation-300,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
 kimi-k2-6,bosgame-m5,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
 kimi-k2-6,framework-desktop-395-128gb,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
+kimi-k2-6,framework-desktop-395-64gb,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
 kimi-k2-6,dell-pro-max-gb10,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
 kimi-k2-6,lenovo-thinkstation-pgx,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
 kimi-k2-6,msi-edgexpert,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
@@ -712,6 +768,10 @@ kimi-k2-6,minisforum-ms-s1-max-p495,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,fal
 kimi-k2-6,minisforum-ms-s1-max-64gb,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
 kimi-k2-6,radeon-rx-9070,Q4_K_M,8192,566.2,564.6,0.5,needs-offload,false,,,
 kimi-k2-6,radeon-rx-9060-xt-16gb,Q4_K_M,8192,566.2,564.6,0.5,needs-offload,false,,,
+kimi-k2-6,dell-creator-edition-desktop,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
+kimi-k2-6,rtx-pro-5500-blackwell,Q4_K_M,8192,566.2,564.6,0.5,needs-offload,false,,,
+kimi-k2-6,rtx-pro-2000-blackwell,Q4_K_M,8192,566.2,564.6,0.5,needs-offload,false,,,
+kimi-k2-6,radeon-ai-pro-r9600,Q4_K_M,8192,566.2,564.6,0.5,needs-offload,false,,,
 kimi-k2-6,rtx-3060-12gb,Q4_K_M,8192,566.2,564.6,0.5,needs-offload,false,,,
 kimi-k2-6,rtx-3080-10gb,Q4_K_M,8192,566.2,564.6,0.5,needs-offload,false,,,
 kimi-k2-6,rtx-3090,Q4_K_M,8192,566.2,564.6,0.5,needs-offload,false,,,
@@ -759,6 +819,7 @@ glm-4-7-flash,hp-z2-mini-g1a,Q4_K_M,8192,18.4,16.9,0.4,fits,false,17,39.6,113.2
 glm-4-7-flash,corsair-ai-workstation-300,Q4_K_M,8192,18.4,16.9,0.4,fits,false,17,39.6,113.2
 glm-4-7-flash,bosgame-m5,Q4_K_M,8192,18.4,16.9,0.4,fits,false,17,39.6,113.2
 glm-4-7-flash,framework-desktop-395-128gb,Q4_K_M,8192,18.4,16.9,0.4,fits,false,17,39.6,113.2
+glm-4-7-flash,framework-desktop-395-64gb,Q4_K_M,8192,18.4,16.9,0.4,fits,false,17,39.6,113.2
 glm-4-7-flash,dell-pro-max-gb10,Q4_K_M,8192,18.4,16.9,0.4,fits,false,18.1,42.2,120.7
 glm-4-7-flash,lenovo-thinkstation-pgx,Q4_K_M,8192,18.4,16.9,0.4,fits,false,18.1,42.2,120.7
 glm-4-7-flash,msi-edgexpert,Q4_K_M,8192,18.4,16.9,0.4,fits,false,18.1,42.2,120.7
@@ -773,6 +834,10 @@ glm-4-7-flash,minisforum-ms-s1-max-p495,Q4_K_M,8192,18.4,16.9,0.4,fits,false,,,
 glm-4-7-flash,minisforum-ms-s1-max-64gb,Q4_K_M,8192,18.4,16.9,0.4,fits,false,,,
 glm-4-7-flash,radeon-rx-9070,Q4_K_M,8192,18.4,16.9,0.4,needs-offload,false,,,
 glm-4-7-flash,radeon-rx-9060-xt-16gb,Q4_K_M,8192,18.4,16.9,0.4,needs-offload,false,,,
+glm-4-7-flash,dell-creator-edition-desktop,Q4_K_M,8192,18.4,16.9,0.4,fits,false,,,
+glm-4-7-flash,rtx-pro-5500-blackwell,Q4_K_M,8192,18.4,16.9,0.4,fits,false,92.7,216.3,618
+glm-4-7-flash,rtx-pro-2000-blackwell,Q4_K_M,8192,18.4,16.9,0.4,needs-offload,false,,,
+glm-4-7-flash,radeon-ai-pro-r9600,Q4_K_M,8192,18.4,16.9,0.4,fits,false,42.4,99,282.9
 glm-4-7-flash,rtx-3060-12gb,Q4_K_M,8192,18.4,16.9,0.4,needs-offload,false,,,
 glm-4-7-flash,rtx-3080-10gb,Q4_K_M,8192,18.4,16.9,0.4,needs-offload,false,,,
 glm-4-7-flash,rtx-3090,Q4_K_M,8192,18.4,16.9,0.4,fits,false,62.1,144.8,413.7
@@ -820,6 +885,7 @@ mistral-medium-3-5-128b,hp-z2-mini-g1a,Q4_K_M,8192,76,72.3,2.8,fits,false,1.6,2.
 mistral-medium-3-5-128b,corsair-ai-workstation-300,Q4_K_M,8192,76,72.3,2.8,fits,false,1.6,2.5,3.2
 mistral-medium-3-5-128b,bosgame-m5,Q4_K_M,8192,76,72.3,2.8,fits,false,1.6,2.5,3.2
 mistral-medium-3-5-128b,framework-desktop-395-128gb,Q4_K_M,8192,76,72.3,2.8,fits,false,1.6,2.5,3.2
+mistral-medium-3-5-128b,framework-desktop-395-64gb,Q4_K_M,8192,76,72.3,2.8,does-not-fit,false,,,
 mistral-medium-3-5-128b,dell-pro-max-gb10,Q4_K_M,8192,76,72.3,2.8,fits,false,1.7,2.7,3.4
 mistral-medium-3-5-128b,lenovo-thinkstation-pgx,Q4_K_M,8192,76,72.3,2.8,fits,false,1.7,2.7,3.4
 mistral-medium-3-5-128b,msi-edgexpert,Q4_K_M,8192,76,72.3,2.8,fits,false,1.7,2.7,3.4
@@ -834,6 +900,10 @@ mistral-medium-3-5-128b,minisforum-ms-s1-max-p495,Q4_K_M,8192,76,72.3,2.8,fits,f
 mistral-medium-3-5-128b,minisforum-ms-s1-max-64gb,Q4_K_M,8192,76,72.3,2.8,does-not-fit,false,,,
 mistral-medium-3-5-128b,radeon-rx-9070,Q4_K_M,8192,76,72.3,2.8,needs-offload,false,,,
 mistral-medium-3-5-128b,radeon-rx-9060-xt-16gb,Q4_K_M,8192,76,72.3,2.8,needs-offload,false,,,
+mistral-medium-3-5-128b,dell-creator-edition-desktop,Q4_K_M,8192,76,72.3,2.8,fits,false,,,
+mistral-medium-3-5-128b,rtx-pro-5500-blackwell,Q4_K_M,8192,76,72.3,2.8,tight,false,8.7,13.9,17.4
+mistral-medium-3-5-128b,rtx-pro-2000-blackwell,Q4_K_M,8192,76,72.3,2.8,needs-offload,false,,,
+mistral-medium-3-5-128b,radeon-ai-pro-r9600,Q4_K_M,8192,76,72.3,2.8,needs-offload,false,,,
 mistral-medium-3-5-128b,rtx-3060-12gb,Q4_K_M,8192,76,72.3,2.8,needs-offload,false,,,
 mistral-medium-3-5-128b,rtx-3080-10gb,Q4_K_M,8192,76,72.3,2.8,needs-offload,false,,,
 mistral-medium-3-5-128b,rtx-3090,Q4_K_M,8192,76,72.3,2.8,needs-offload,false,,,
@@ -881,6 +951,7 @@ qwen3-8-27b,hp-z2-mini-g1a,Q4_K_M,8192,16.9,15.2,0.6,fits,false,7.5,12,15
 qwen3-8-27b,corsair-ai-workstation-300,Q4_K_M,8192,16.9,15.2,0.6,fits,false,7.5,12,15
 qwen3-8-27b,bosgame-m5,Q4_K_M,8192,16.9,15.2,0.6,fits,false,7.5,12,15
 qwen3-8-27b,framework-desktop-395-128gb,Q4_K_M,8192,16.9,15.2,0.6,fits,false,7.5,12,15
+qwen3-8-27b,framework-desktop-395-64gb,Q4_K_M,8192,16.9,15.2,0.6,fits,false,7.5,12,15
 qwen3-8-27b,dell-pro-max-gb10,Q4_K_M,8192,16.9,15.2,0.6,fits,false,8,12.8,16
 qwen3-8-27b,lenovo-thinkstation-pgx,Q4_K_M,8192,16.9,15.2,0.6,fits,false,8,12.8,16
 qwen3-8-27b,msi-edgexpert,Q4_K_M,8192,16.9,15.2,0.6,fits,false,8,12.8,16
@@ -895,6 +966,10 @@ qwen3-8-27b,minisforum-ms-s1-max-p495,Q4_K_M,8192,16.9,15.2,0.6,fits,false,,,
 qwen3-8-27b,minisforum-ms-s1-max-64gb,Q4_K_M,8192,16.9,15.2,0.6,fits,false,,,
 qwen3-8-27b,radeon-rx-9070,Q4_K_M,8192,16.9,15.2,0.6,needs-offload,false,,,
 qwen3-8-27b,radeon-rx-9060-xt-16gb,Q4_K_M,8192,16.9,15.2,0.6,needs-offload,false,,,
+qwen3-8-27b,dell-creator-edition-desktop,Q4_K_M,8192,16.9,15.2,0.6,fits,false,,,
+qwen3-8-27b,rtx-pro-5500-blackwell,Q4_K_M,8192,16.9,15.2,0.6,fits,false,41,65.6,82
+qwen3-8-27b,rtx-pro-2000-blackwell,Q4_K_M,8192,16.9,15.2,0.6,needs-offload,false,,,
+qwen3-8-27b,radeon-ai-pro-r9600,Q4_K_M,8192,16.9,15.2,0.6,fits,false,18.8,30,37.5
 qwen3-8-27b,rtx-3060-12gb,Q4_K_M,8192,16.9,15.2,0.6,needs-offload,false,,,
 qwen3-8-27b,rtx-3080-10gb,Q4_K_M,8192,16.9,15.2,0.6,needs-offload,false,,,
 qwen3-8-27b,rtx-3090,Q4_K_M,8192,16.9,15.2,0.6,fits,false,27.4,43.9,54.9
@@ -942,6 +1017,7 @@ qwen3-5-9b,hp-z2-mini-g1a,Q4_K_M,8192,6.4,5.1,0.3,fits,false,22.2,35.5,44.3
 qwen3-5-9b,corsair-ai-workstation-300,Q4_K_M,8192,6.4,5.1,0.3,fits,false,22.2,35.5,44.3
 qwen3-5-9b,bosgame-m5,Q4_K_M,8192,6.4,5.1,0.3,fits,false,22.2,35.5,44.3
 qwen3-5-9b,framework-desktop-395-128gb,Q4_K_M,8192,6.4,5.1,0.3,fits,false,22.2,35.5,44.3
+qwen3-5-9b,framework-desktop-395-64gb,Q4_K_M,8192,6.4,5.1,0.3,fits,false,22.2,35.5,44.3
 qwen3-5-9b,dell-pro-max-gb10,Q4_K_M,8192,6.4,5.1,0.3,fits,false,23.6,37.8,47.3
 qwen3-5-9b,lenovo-thinkstation-pgx,Q4_K_M,8192,6.4,5.1,0.3,fits,false,23.6,37.8,47.3
 qwen3-5-9b,msi-edgexpert,Q4_K_M,8192,6.4,5.1,0.3,fits,false,23.6,37.8,47.3
@@ -956,6 +1032,10 @@ qwen3-5-9b,minisforum-ms-s1-max-p495,Q4_K_M,8192,6.4,5.1,0.3,fits,false,,,
 qwen3-5-9b,minisforum-ms-s1-max-64gb,Q4_K_M,8192,6.4,5.1,0.3,fits,false,,,
 qwen3-5-9b,radeon-rx-9070,Q4_K_M,8192,6.4,5.1,0.3,fits,false,55.4,88.7,110.8
 qwen3-5-9b,radeon-rx-9060-xt-16gb,Q4_K_M,8192,6.4,5.1,0.3,fits,false,27.7,44.3,55.4
+qwen3-5-9b,dell-creator-edition-desktop,Q4_K_M,8192,6.4,5.1,0.3,fits,false,,,
+qwen3-5-9b,rtx-pro-5500-blackwell,Q4_K_M,8192,6.4,5.1,0.3,fits,false,121,193.7,242.1
+qwen3-5-9b,rtx-pro-2000-blackwell,Q4_K_M,8192,6.4,5.1,0.3,fits,false,24.9,39.9,49.9
+qwen3-5-9b,radeon-ai-pro-r9600,Q4_K_M,8192,6.4,5.1,0.3,fits,false,55.4,88.7,110.8
 qwen3-5-9b,rtx-3060-12gb,Q4_K_M,8192,6.4,5.1,0.3,fits,false,31.2,49.9,62.3
 qwen3-5-9b,rtx-3080-10gb,Q4_K_M,8192,6.4,5.1,0.3,fits,false,65.8,105.3,131.6
 qwen3-5-9b,rtx-3090,Q4_K_M,8192,6.4,5.1,0.3,fits,false,81,129.7,162.1
@@ -1003,6 +1083,7 @@ qwen3-6-35b-a3b,hp-z2-mini-g1a,Q4_K_M,8192,21,19.8,0.2,fits,false,18.7,43.7,124.
 qwen3-6-35b-a3b,corsair-ai-workstation-300,Q4_K_M,8192,21,19.8,0.2,fits,false,18.7,43.7,124.9
 qwen3-6-35b-a3b,bosgame-m5,Q4_K_M,8192,21,19.8,0.2,fits,false,18.7,43.7,124.9
 qwen3-6-35b-a3b,framework-desktop-395-128gb,Q4_K_M,8192,21,19.8,0.2,fits,false,18.7,43.7,124.9
+qwen3-6-35b-a3b,framework-desktop-395-64gb,Q4_K_M,8192,21,19.8,0.2,fits,false,18.7,43.7,124.9
 qwen3-6-35b-a3b,dell-pro-max-gb10,Q4_K_M,8192,21,19.8,0.2,fits,false,20,46.6,133.2
 qwen3-6-35b-a3b,lenovo-thinkstation-pgx,Q4_K_M,8192,21,19.8,0.2,fits,false,20,46.6,133.2
 qwen3-6-35b-a3b,msi-edgexpert,Q4_K_M,8192,21,19.8,0.2,fits,false,20,46.6,133.2
@@ -1017,6 +1098,10 @@ qwen3-6-35b-a3b,minisforum-ms-s1-max-p495,Q4_K_M,8192,21,19.8,0.2,fits,false,,,
 qwen3-6-35b-a3b,minisforum-ms-s1-max-64gb,Q4_K_M,8192,21,19.8,0.2,fits,false,,,
 qwen3-6-35b-a3b,radeon-rx-9070,Q4_K_M,8192,21,19.8,0.2,needs-offload,false,,,
 qwen3-6-35b-a3b,radeon-rx-9060-xt-16gb,Q4_K_M,8192,21,19.8,0.2,needs-offload,false,,,
+qwen3-6-35b-a3b,dell-creator-edition-desktop,Q4_K_M,8192,21,19.8,0.2,fits,false,,,
+qwen3-6-35b-a3b,rtx-pro-5500-blackwell,Q4_K_M,8192,21,19.8,0.2,fits,false,102.3,238.7,682.1
+qwen3-6-35b-a3b,rtx-pro-2000-blackwell,Q4_K_M,8192,21,19.8,0.2,needs-offload,false,,,
+qwen3-6-35b-a3b,radeon-ai-pro-r9600,Q4_K_M,8192,21,19.8,0.2,fits,false,46.8,109.3,312.3
 qwen3-6-35b-a3b,rtx-3060-12gb,Q4_K_M,8192,21,19.8,0.2,needs-offload,false,,,
 qwen3-6-35b-a3b,rtx-3080-10gb,Q4_K_M,8192,21,19.8,0.2,needs-offload,false,,,
 qwen3-6-35b-a3b,rtx-3090,Q4_K_M,8192,21,19.8,0.2,fits,false,68.5,159.8,456.7
@@ -1064,6 +1149,7 @@ qwen3-6-27b,hp-z2-mini-g1a,Q4_K_M,8192,16.9,15.2,0.6,fits,false,7.5,12,15
 qwen3-6-27b,corsair-ai-workstation-300,Q4_K_M,8192,16.9,15.2,0.6,fits,false,7.5,12,15
 qwen3-6-27b,bosgame-m5,Q4_K_M,8192,16.9,15.2,0.6,fits,false,7.5,12,15
 qwen3-6-27b,framework-desktop-395-128gb,Q4_K_M,8192,16.9,15.2,0.6,fits,false,7.5,12,15
+qwen3-6-27b,framework-desktop-395-64gb,Q4_K_M,8192,16.9,15.2,0.6,fits,false,7.5,12,15
 qwen3-6-27b,dell-pro-max-gb10,Q4_K_M,8192,16.9,15.2,0.6,fits,false,8,12.8,16
 qwen3-6-27b,lenovo-thinkstation-pgx,Q4_K_M,8192,16.9,15.2,0.6,fits,false,8,12.8,16
 qwen3-6-27b,msi-edgexpert,Q4_K_M,8192,16.9,15.2,0.6,fits,false,8,12.8,16
@@ -1078,6 +1164,10 @@ qwen3-6-27b,minisforum-ms-s1-max-p495,Q4_K_M,8192,16.9,15.2,0.6,fits,false,,,
 qwen3-6-27b,minisforum-ms-s1-max-64gb,Q4_K_M,8192,16.9,15.2,0.6,fits,false,,,
 qwen3-6-27b,radeon-rx-9070,Q4_K_M,8192,16.9,15.2,0.6,needs-offload,false,,,
 qwen3-6-27b,radeon-rx-9060-xt-16gb,Q4_K_M,8192,16.9,15.2,0.6,needs-offload,false,,,
+qwen3-6-27b,dell-creator-edition-desktop,Q4_K_M,8192,16.9,15.2,0.6,fits,false,,,
+qwen3-6-27b,rtx-pro-5500-blackwell,Q4_K_M,8192,16.9,15.2,0.6,fits,false,41,65.6,82
+qwen3-6-27b,rtx-pro-2000-blackwell,Q4_K_M,8192,16.9,15.2,0.6,needs-offload,false,,,
+qwen3-6-27b,radeon-ai-pro-r9600,Q4_K_M,8192,16.9,15.2,0.6,fits,false,18.8,30,37.5
 qwen3-6-27b,rtx-3060-12gb,Q4_K_M,8192,16.9,15.2,0.6,needs-offload,false,,,
 qwen3-6-27b,rtx-3080-10gb,Q4_K_M,8192,16.9,15.2,0.6,needs-offload,false,,,
 qwen3-6-27b,rtx-3090,Q4_K_M,8192,16.9,15.2,0.6,fits,false,27.4,43.9,54.9
@@ -1125,6 +1215,7 @@ gemma-4-31b,hp-z2-mini-g1a,Q4_K_M,8192,19.7,17.3,1.4,fits,false,6.4,10.2,12.7
 gemma-4-31b,corsair-ai-workstation-300,Q4_K_M,8192,19.7,17.3,1.4,fits,false,6.4,10.2,12.7
 gemma-4-31b,bosgame-m5,Q4_K_M,8192,19.7,17.3,1.4,fits,false,6.4,10.2,12.7
 gemma-4-31b,framework-desktop-395-128gb,Q4_K_M,8192,19.7,17.3,1.4,fits,false,6.4,10.2,12.7
+gemma-4-31b,framework-desktop-395-64gb,Q4_K_M,8192,19.7,17.3,1.4,fits,false,6.4,10.2,12.7
 gemma-4-31b,dell-pro-max-gb10,Q4_K_M,8192,19.7,17.3,1.4,fits,false,6.8,10.9,13.6
 gemma-4-31b,lenovo-thinkstation-pgx,Q4_K_M,8192,19.7,17.3,1.4,fits,false,6.8,10.9,13.6
 gemma-4-31b,msi-edgexpert,Q4_K_M,8192,19.7,17.3,1.4,fits,false,6.8,10.9,13.6
@@ -1139,6 +1230,10 @@ gemma-4-31b,minisforum-ms-s1-max-p495,Q4_K_M,8192,19.7,17.3,1.4,fits,false,,,
 gemma-4-31b,minisforum-ms-s1-max-64gb,Q4_K_M,8192,19.7,17.3,1.4,fits,false,,,
 gemma-4-31b,radeon-rx-9070,Q4_K_M,8192,19.7,17.3,1.4,needs-offload,false,,,
 gemma-4-31b,radeon-rx-9060-xt-16gb,Q4_K_M,8192,19.7,17.3,1.4,needs-offload,false,,,
+gemma-4-31b,dell-creator-edition-desktop,Q4_K_M,8192,19.7,17.3,1.4,fits,false,,,
+gemma-4-31b,rtx-pro-5500-blackwell,Q4_K_M,8192,19.7,17.3,1.4,fits,false,34.7,55.6,69.5
+gemma-4-31b,rtx-pro-2000-blackwell,Q4_K_M,8192,19.7,17.3,1.4,needs-offload,false,,,
+gemma-4-31b,radeon-ai-pro-r9600,Q4_K_M,8192,19.7,17.3,1.4,fits,false,15.9,25.4,31.8
 gemma-4-31b,rtx-3060-12gb,Q4_K_M,8192,19.7,17.3,1.4,needs-offload,false,,,
 gemma-4-31b,rtx-3080-10gb,Q4_K_M,8192,19.7,17.3,1.4,needs-offload,false,,,
 gemma-4-31b,rtx-3090,Q4_K_M,8192,19.7,17.3,1.4,fits,false,23.3,37.2,46.5
@@ -1186,6 +1281,7 @@ gemma-4-26b-a4b,hp-z2-mini-g1a,Q4_K_M,8192,15.6,14.2,0.4,fits,false,14.3,33.4,95
 gemma-4-26b-a4b,corsair-ai-workstation-300,Q4_K_M,8192,15.6,14.2,0.4,fits,false,14.3,33.4,95.5
 gemma-4-26b-a4b,bosgame-m5,Q4_K_M,8192,15.6,14.2,0.4,fits,false,14.3,33.4,95.5
 gemma-4-26b-a4b,framework-desktop-395-128gb,Q4_K_M,8192,15.6,14.2,0.4,fits,false,14.3,33.4,95.5
+gemma-4-26b-a4b,framework-desktop-395-64gb,Q4_K_M,8192,15.6,14.2,0.4,fits,false,14.3,33.4,95.5
 gemma-4-26b-a4b,dell-pro-max-gb10,Q4_K_M,8192,15.6,14.2,0.4,fits,false,15.3,35.6,101.8
 gemma-4-26b-a4b,lenovo-thinkstation-pgx,Q4_K_M,8192,15.6,14.2,0.4,fits,false,15.3,35.6,101.8
 gemma-4-26b-a4b,msi-edgexpert,Q4_K_M,8192,15.6,14.2,0.4,fits,false,15.3,35.6,101.8
@@ -1200,6 +1296,10 @@ gemma-4-26b-a4b,minisforum-ms-s1-max-p495,Q4_K_M,8192,15.6,14.2,0.4,fits,false,,
 gemma-4-26b-a4b,minisforum-ms-s1-max-64gb,Q4_K_M,8192,15.6,14.2,0.4,fits,false,,,
 gemma-4-26b-a4b,radeon-rx-9070,Q4_K_M,8192,15.6,14.2,0.4,tight,false,35.8,83.5,238.7
 gemma-4-26b-a4b,radeon-rx-9060-xt-16gb,Q4_K_M,8192,15.6,14.2,0.4,tight,false,17.9,41.8,119.3
+gemma-4-26b-a4b,dell-creator-edition-desktop,Q4_K_M,8192,15.6,14.2,0.4,fits,false,,,
+gemma-4-26b-a4b,rtx-pro-5500-blackwell,Q4_K_M,8192,15.6,14.2,0.4,fits,false,78.2,182.5,521.4
+gemma-4-26b-a4b,rtx-pro-2000-blackwell,Q4_K_M,8192,15.6,14.2,0.4,tight,false,16.1,37.6,107.4
+gemma-4-26b-a4b,radeon-ai-pro-r9600,Q4_K_M,8192,15.6,14.2,0.4,fits,false,35.8,83.5,238.7
 gemma-4-26b-a4b,rtx-3060-12gb,Q4_K_M,8192,15.6,14.2,0.4,needs-offload,false,,,
 gemma-4-26b-a4b,rtx-3080-10gb,Q4_K_M,8192,15.6,14.2,0.4,needs-offload,false,,,
 gemma-4-26b-a4b,rtx-3090,Q4_K_M,8192,15.6,14.2,0.4,fits,false,52.4,122.2,349.1
@@ -1247,6 +1347,7 @@ gemma-4-12b,hp-z2-mini-g1a,Q4_K_M,8192,8.2,6.7,0.4,fits,false,16.6,26.5,33.2
 gemma-4-12b,corsair-ai-workstation-300,Q4_K_M,8192,8.2,6.7,0.4,fits,false,16.6,26.5,33.2
 gemma-4-12b,bosgame-m5,Q4_K_M,8192,8.2,6.7,0.4,fits,false,16.6,26.5,33.2
 gemma-4-12b,framework-desktop-395-128gb,Q4_K_M,8192,8.2,6.7,0.4,fits,false,16.6,26.5,33.2
+gemma-4-12b,framework-desktop-395-64gb,Q4_K_M,8192,8.2,6.7,0.4,fits,false,16.6,26.5,33.2
 gemma-4-12b,dell-pro-max-gb10,Q4_K_M,8192,8.2,6.7,0.4,fits,false,17.7,28.3,35.4
 gemma-4-12b,lenovo-thinkstation-pgx,Q4_K_M,8192,8.2,6.7,0.4,fits,false,17.7,28.3,35.4
 gemma-4-12b,msi-edgexpert,Q4_K_M,8192,8.2,6.7,0.4,fits,false,17.7,28.3,35.4
@@ -1261,6 +1362,10 @@ gemma-4-12b,minisforum-ms-s1-max-p495,Q4_K_M,8192,8.2,6.7,0.4,fits,false,,,
 gemma-4-12b,minisforum-ms-s1-max-64gb,Q4_K_M,8192,8.2,6.7,0.4,fits,false,,,
 gemma-4-12b,radeon-rx-9070,Q4_K_M,8192,8.2,6.7,0.4,fits,false,41.5,66.4,83
 gemma-4-12b,radeon-rx-9060-xt-16gb,Q4_K_M,8192,8.2,6.7,0.4,fits,false,20.7,33.2,41.5
+gemma-4-12b,dell-creator-edition-desktop,Q4_K_M,8192,8.2,6.7,0.4,fits,false,,,
+gemma-4-12b,rtx-pro-5500-blackwell,Q4_K_M,8192,8.2,6.7,0.4,fits,false,90.6,145,181.2
+gemma-4-12b,rtx-pro-2000-blackwell,Q4_K_M,8192,8.2,6.7,0.4,fits,false,18.7,29.9,37.3
+gemma-4-12b,radeon-ai-pro-r9600,Q4_K_M,8192,8.2,6.7,0.4,fits,false,41.5,66.4,83
 gemma-4-12b,rtx-3060-12gb,Q4_K_M,8192,8.2,6.7,0.4,fits,false,23.3,37.3,46.7
 gemma-4-12b,rtx-3080-10gb,Q4_K_M,8192,8.2,6.7,0.4,fits,false,49.3,78.8,98.5
 gemma-4-12b,rtx-3090,Q4_K_M,8192,8.2,6.7,0.4,fits,false,60.7,97.1,121.3
@@ -1308,6 +1413,7 @@ nemotron-3-nano-30b-a3b,hp-z2-mini-g1a,Q4_K_M,8192,18,16.9,0.1,fits,false,17.3,4
 nemotron-3-nano-30b-a3b,corsair-ai-workstation-300,Q4_K_M,8192,18,16.9,0.1,fits,false,17.3,40.4,115.3
 nemotron-3-nano-30b-a3b,bosgame-m5,Q4_K_M,8192,18,16.9,0.1,fits,false,17.3,40.4,115.3
 nemotron-3-nano-30b-a3b,framework-desktop-395-128gb,Q4_K_M,8192,18,16.9,0.1,fits,false,17.3,40.4,115.3
+nemotron-3-nano-30b-a3b,framework-desktop-395-64gb,Q4_K_M,8192,18,16.9,0.1,fits,false,17.3,40.4,115.3
 nemotron-3-nano-30b-a3b,dell-pro-max-gb10,Q4_K_M,8192,18,16.9,0.1,fits,false,18.4,43,122.9
 nemotron-3-nano-30b-a3b,lenovo-thinkstation-pgx,Q4_K_M,8192,18,16.9,0.1,fits,false,18.4,43,122.9
 nemotron-3-nano-30b-a3b,msi-edgexpert,Q4_K_M,8192,18,16.9,0.1,fits,false,18.4,43,122.9
@@ -1322,6 +1428,10 @@ nemotron-3-nano-30b-a3b,minisforum-ms-s1-max-p495,Q4_K_M,8192,18,16.9,0.1,fits,f
 nemotron-3-nano-30b-a3b,minisforum-ms-s1-max-64gb,Q4_K_M,8192,18,16.9,0.1,fits,false,,,
 nemotron-3-nano-30b-a3b,radeon-rx-9070,Q4_K_M,8192,18,16.9,0.1,needs-offload,false,,,
 nemotron-3-nano-30b-a3b,radeon-rx-9060-xt-16gb,Q4_K_M,8192,18,16.9,0.1,needs-offload,false,,,
+nemotron-3-nano-30b-a3b,dell-creator-edition-desktop,Q4_K_M,8192,18,16.9,0.1,fits,false,,,
+nemotron-3-nano-30b-a3b,rtx-pro-5500-blackwell,Q4_K_M,8192,18,16.9,0.1,fits,false,94.4,220.4,629.6
+nemotron-3-nano-30b-a3b,rtx-pro-2000-blackwell,Q4_K_M,8192,18,16.9,0.1,needs-offload,false,,,
+nemotron-3-nano-30b-a3b,radeon-ai-pro-r9600,Q4_K_M,8192,18,16.9,0.1,fits,false,43.2,100.9,288.2
 nemotron-3-nano-30b-a3b,rtx-3060-12gb,Q4_K_M,8192,18,16.9,0.1,needs-offload,false,,,
 nemotron-3-nano-30b-a3b,rtx-3080-10gb,Q4_K_M,8192,18,16.9,0.1,needs-offload,false,,,
 nemotron-3-nano-30b-a3b,rtx-3090,Q4_K_M,8192,18,16.9,0.1,fits,false,63.2,147.5,421.5
@@ -1369,6 +1479,7 @@ nemotron-3-super-120b-a12b,hp-z2-mini-g1a,Q4_K_M,8192,69,67.8,0.2,fits,false,5.1
 nemotron-3-super-120b-a12b,corsair-ai-workstation-300,Q4_K_M,8192,69,67.8,0.2,fits,false,5.1,11.9,34.1
 nemotron-3-super-120b-a12b,bosgame-m5,Q4_K_M,8192,69,67.8,0.2,fits,false,5.1,11.9,34.1
 nemotron-3-super-120b-a12b,framework-desktop-395-128gb,Q4_K_M,8192,69,67.8,0.2,fits,false,5.1,11.9,34.1
+nemotron-3-super-120b-a12b,framework-desktop-395-64gb,Q4_K_M,8192,69,67.8,0.2,does-not-fit,false,,,
 nemotron-3-super-120b-a12b,dell-pro-max-gb10,Q4_K_M,8192,69,67.8,0.2,fits,false,5.5,12.7,36.4
 nemotron-3-super-120b-a12b,lenovo-thinkstation-pgx,Q4_K_M,8192,69,67.8,0.2,fits,false,5.5,12.7,36.4
 nemotron-3-super-120b-a12b,msi-edgexpert,Q4_K_M,8192,69,67.8,0.2,fits,false,5.5,12.7,36.4
@@ -1383,6 +1494,10 @@ nemotron-3-super-120b-a12b,minisforum-ms-s1-max-p495,Q4_K_M,8192,69,67.8,0.2,fit
 nemotron-3-super-120b-a12b,minisforum-ms-s1-max-64gb,Q4_K_M,8192,69,67.8,0.2,does-not-fit,false,,,
 nemotron-3-super-120b-a12b,radeon-rx-9070,Q4_K_M,8192,69,67.8,0.2,needs-offload,false,,,
 nemotron-3-super-120b-a12b,radeon-rx-9060-xt-16gb,Q4_K_M,8192,69,67.8,0.2,needs-offload,false,,,
+nemotron-3-super-120b-a12b,dell-creator-edition-desktop,Q4_K_M,8192,69,67.8,0.2,fits,false,,,
+nemotron-3-super-120b-a12b,rtx-pro-5500-blackwell,Q4_K_M,8192,69,67.8,0.2,fits,false,27.9,65.2,186.2
+nemotron-3-super-120b-a12b,rtx-pro-2000-blackwell,Q4_K_M,8192,69,67.8,0.2,needs-offload,false,,,
+nemotron-3-super-120b-a12b,radeon-ai-pro-r9600,Q4_K_M,8192,69,67.8,0.2,needs-offload,false,,,
 nemotron-3-super-120b-a12b,rtx-3060-12gb,Q4_K_M,8192,69,67.8,0.2,needs-offload,false,,,
 nemotron-3-super-120b-a12b,rtx-3080-10gb,Q4_K_M,8192,69,67.8,0.2,needs-offload,false,,,
 nemotron-3-super-120b-a12b,rtx-3090,Q4_K_M,8192,69,67.8,0.2,needs-offload,false,,,
@@ -1430,6 +1545,7 @@ qwen3-5-27b,hp-z2-mini-g1a,Q4_K_M,8192,16.9,15.2,0.6,fits,false,7.5,12,15
 qwen3-5-27b,corsair-ai-workstation-300,Q4_K_M,8192,16.9,15.2,0.6,fits,false,7.5,12,15
 qwen3-5-27b,bosgame-m5,Q4_K_M,8192,16.9,15.2,0.6,fits,false,7.5,12,15
 qwen3-5-27b,framework-desktop-395-128gb,Q4_K_M,8192,16.9,15.2,0.6,fits,false,7.5,12,15
+qwen3-5-27b,framework-desktop-395-64gb,Q4_K_M,8192,16.9,15.2,0.6,fits,false,7.5,12,15
 qwen3-5-27b,dell-pro-max-gb10,Q4_K_M,8192,16.9,15.2,0.6,fits,false,8,12.8,16
 qwen3-5-27b,lenovo-thinkstation-pgx,Q4_K_M,8192,16.9,15.2,0.6,fits,false,8,12.8,16
 qwen3-5-27b,msi-edgexpert,Q4_K_M,8192,16.9,15.2,0.6,fits,false,8,12.8,16
@@ -1444,6 +1560,10 @@ qwen3-5-27b,minisforum-ms-s1-max-p495,Q4_K_M,8192,16.9,15.2,0.6,fits,false,,,
 qwen3-5-27b,minisforum-ms-s1-max-64gb,Q4_K_M,8192,16.9,15.2,0.6,fits,false,,,
 qwen3-5-27b,radeon-rx-9070,Q4_K_M,8192,16.9,15.2,0.6,needs-offload,false,,,
 qwen3-5-27b,radeon-rx-9060-xt-16gb,Q4_K_M,8192,16.9,15.2,0.6,needs-offload,false,,,
+qwen3-5-27b,dell-creator-edition-desktop,Q4_K_M,8192,16.9,15.2,0.6,fits,false,,,
+qwen3-5-27b,rtx-pro-5500-blackwell,Q4_K_M,8192,16.9,15.2,0.6,fits,false,41,65.6,82
+qwen3-5-27b,rtx-pro-2000-blackwell,Q4_K_M,8192,16.9,15.2,0.6,needs-offload,false,,,
+qwen3-5-27b,radeon-ai-pro-r9600,Q4_K_M,8192,16.9,15.2,0.6,fits,false,18.8,30,37.5
 qwen3-5-27b,rtx-3060-12gb,Q4_K_M,8192,16.9,15.2,0.6,needs-offload,false,,,
 qwen3-5-27b,rtx-3080-10gb,Q4_K_M,8192,16.9,15.2,0.6,needs-offload,false,,,
 qwen3-5-27b,rtx-3090,Q4_K_M,8192,16.9,15.2,0.6,fits,false,27.4,43.9,54.9
@@ -1491,6 +1611,7 @@ qwen3-5-35b-a3b,hp-z2-mini-g1a,Q4_K_M,8192,21,19.8,0.2,fits,false,18.7,43.7,124.
 qwen3-5-35b-a3b,corsair-ai-workstation-300,Q4_K_M,8192,21,19.8,0.2,fits,false,18.7,43.7,124.9
 qwen3-5-35b-a3b,bosgame-m5,Q4_K_M,8192,21,19.8,0.2,fits,false,18.7,43.7,124.9
 qwen3-5-35b-a3b,framework-desktop-395-128gb,Q4_K_M,8192,21,19.8,0.2,fits,false,18.7,43.7,124.9
+qwen3-5-35b-a3b,framework-desktop-395-64gb,Q4_K_M,8192,21,19.8,0.2,fits,false,18.7,43.7,124.9
 qwen3-5-35b-a3b,dell-pro-max-gb10,Q4_K_M,8192,21,19.8,0.2,fits,false,20,46.6,133.2
 qwen3-5-35b-a3b,lenovo-thinkstation-pgx,Q4_K_M,8192,21,19.8,0.2,fits,false,20,46.6,133.2
 qwen3-5-35b-a3b,msi-edgexpert,Q4_K_M,8192,21,19.8,0.2,fits,false,20,46.6,133.2
@@ -1505,6 +1626,10 @@ qwen3-5-35b-a3b,minisforum-ms-s1-max-p495,Q4_K_M,8192,21,19.8,0.2,fits,false,,,
 qwen3-5-35b-a3b,minisforum-ms-s1-max-64gb,Q4_K_M,8192,21,19.8,0.2,fits,false,,,
 qwen3-5-35b-a3b,radeon-rx-9070,Q4_K_M,8192,21,19.8,0.2,needs-offload,false,,,
 qwen3-5-35b-a3b,radeon-rx-9060-xt-16gb,Q4_K_M,8192,21,19.8,0.2,needs-offload,false,,,
+qwen3-5-35b-a3b,dell-creator-edition-desktop,Q4_K_M,8192,21,19.8,0.2,fits,false,,,
+qwen3-5-35b-a3b,rtx-pro-5500-blackwell,Q4_K_M,8192,21,19.8,0.2,fits,false,102.3,238.7,682.1
+qwen3-5-35b-a3b,rtx-pro-2000-blackwell,Q4_K_M,8192,21,19.8,0.2,needs-offload,false,,,
+qwen3-5-35b-a3b,radeon-ai-pro-r9600,Q4_K_M,8192,21,19.8,0.2,fits,false,46.8,109.3,312.3
 qwen3-5-35b-a3b,rtx-3060-12gb,Q4_K_M,8192,21,19.8,0.2,needs-offload,false,,,
 qwen3-5-35b-a3b,rtx-3080-10gb,Q4_K_M,8192,21,19.8,0.2,needs-offload,false,,,
 qwen3-5-35b-a3b,rtx-3090,Q4_K_M,8192,21,19.8,0.2,fits,false,68.5,159.8,456.7
@@ -1552,6 +1677,7 @@ qwen3-5-122b-a10b,hp-z2-mini-g1a,Q4_K_M,8192,70.2,68.9,0.3,fits,false,6,14,39.9
 qwen3-5-122b-a10b,corsair-ai-workstation-300,Q4_K_M,8192,70.2,68.9,0.3,fits,false,6,14,39.9
 qwen3-5-122b-a10b,bosgame-m5,Q4_K_M,8192,70.2,68.9,0.3,fits,false,6,14,39.9
 qwen3-5-122b-a10b,framework-desktop-395-128gb,Q4_K_M,8192,70.2,68.9,0.3,fits,false,6,14,39.9
+qwen3-5-122b-a10b,framework-desktop-395-64gb,Q4_K_M,8192,70.2,68.9,0.3,does-not-fit,false,,,
 qwen3-5-122b-a10b,dell-pro-max-gb10,Q4_K_M,8192,70.2,68.9,0.3,fits,false,6.4,14.9,42.6
 qwen3-5-122b-a10b,lenovo-thinkstation-pgx,Q4_K_M,8192,70.2,68.9,0.3,fits,false,6.4,14.9,42.6
 qwen3-5-122b-a10b,msi-edgexpert,Q4_K_M,8192,70.2,68.9,0.3,fits,false,6.4,14.9,42.6
@@ -1566,6 +1692,10 @@ qwen3-5-122b-a10b,minisforum-ms-s1-max-p495,Q4_K_M,8192,70.2,68.9,0.3,fits,false
 qwen3-5-122b-a10b,minisforum-ms-s1-max-64gb,Q4_K_M,8192,70.2,68.9,0.3,does-not-fit,false,,,
 qwen3-5-122b-a10b,radeon-rx-9070,Q4_K_M,8192,70.2,68.9,0.3,needs-offload,false,,,
 qwen3-5-122b-a10b,radeon-rx-9060-xt-16gb,Q4_K_M,8192,70.2,68.9,0.3,needs-offload,false,,,
+qwen3-5-122b-a10b,dell-creator-edition-desktop,Q4_K_M,8192,70.2,68.9,0.3,fits,false,,,
+qwen3-5-122b-a10b,rtx-pro-5500-blackwell,Q4_K_M,8192,70.2,68.9,0.3,fits,false,32.7,76.3,217.9
+qwen3-5-122b-a10b,rtx-pro-2000-blackwell,Q4_K_M,8192,70.2,68.9,0.3,needs-offload,false,,,
+qwen3-5-122b-a10b,radeon-ai-pro-r9600,Q4_K_M,8192,70.2,68.9,0.3,needs-offload,false,,,
 qwen3-5-122b-a10b,rtx-3060-12gb,Q4_K_M,8192,70.2,68.9,0.3,needs-offload,false,,,
 qwen3-5-122b-a10b,rtx-3080-10gb,Q4_K_M,8192,70.2,68.9,0.3,needs-offload,false,,,
 qwen3-5-122b-a10b,rtx-3090,Q4_K_M,8192,70.2,68.9,0.3,needs-offload,false,,,
@@ -1613,6 +1743,7 @@ glm-4-6v-flash,hp-z2-mini-g1a,Q4_K_M,8192,6.4,5.1,0.3,fits,false,22.1,35.4,44.2
 glm-4-6v-flash,corsair-ai-workstation-300,Q4_K_M,8192,6.4,5.1,0.3,fits,false,22.1,35.4,44.2
 glm-4-6v-flash,bosgame-m5,Q4_K_M,8192,6.4,5.1,0.3,fits,false,22.1,35.4,44.2
 glm-4-6v-flash,framework-desktop-395-128gb,Q4_K_M,8192,6.4,5.1,0.3,fits,false,22.1,35.4,44.2
+glm-4-6v-flash,framework-desktop-395-64gb,Q4_K_M,8192,6.4,5.1,0.3,fits,false,22.1,35.4,44.2
 glm-4-6v-flash,dell-pro-max-gb10,Q4_K_M,8192,6.4,5.1,0.3,fits,false,23.6,37.7,47.1
 glm-4-6v-flash,lenovo-thinkstation-pgx,Q4_K_M,8192,6.4,5.1,0.3,fits,false,23.6,37.7,47.1
 glm-4-6v-flash,msi-edgexpert,Q4_K_M,8192,6.4,5.1,0.3,fits,false,23.6,37.7,47.1
@@ -1627,6 +1758,10 @@ glm-4-6v-flash,minisforum-ms-s1-max-p495,Q4_K_M,8192,6.4,5.1,0.3,fits,false,,,
 glm-4-6v-flash,minisforum-ms-s1-max-64gb,Q4_K_M,8192,6.4,5.1,0.3,fits,false,,,
 glm-4-6v-flash,radeon-rx-9070,Q4_K_M,8192,6.4,5.1,0.3,fits,false,55.3,88.4,110.5
 glm-4-6v-flash,radeon-rx-9060-xt-16gb,Q4_K_M,8192,6.4,5.1,0.3,fits,false,27.6,44.2,55.3
+glm-4-6v-flash,dell-creator-edition-desktop,Q4_K_M,8192,6.4,5.1,0.3,fits,false,,,
+glm-4-6v-flash,rtx-pro-5500-blackwell,Q4_K_M,8192,6.4,5.1,0.3,fits,false,120.7,193.1,241.4
+glm-4-6v-flash,rtx-pro-2000-blackwell,Q4_K_M,8192,6.4,5.1,0.3,fits,false,24.9,39.8,49.7
+glm-4-6v-flash,radeon-ai-pro-r9600,Q4_K_M,8192,6.4,5.1,0.3,fits,false,55.3,88.4,110.5
 glm-4-6v-flash,rtx-3060-12gb,Q4_K_M,8192,6.4,5.1,0.3,fits,false,31.1,49.7,62.2
 glm-4-6v-flash,rtx-3080-10gb,Q4_K_M,8192,6.4,5.1,0.3,fits,false,65.6,105,131.2
 glm-4-6v-flash,rtx-3090,Q4_K_M,8192,6.4,5.1,0.3,fits,false,80.8,129.3,161.6
@@ -1674,6 +1809,7 @@ kimi-k2-7-code,hp-z2-mini-g1a,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
 kimi-k2-7-code,corsair-ai-workstation-300,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
 kimi-k2-7-code,bosgame-m5,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
 kimi-k2-7-code,framework-desktop-395-128gb,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
+kimi-k2-7-code,framework-desktop-395-64gb,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
 kimi-k2-7-code,dell-pro-max-gb10,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
 kimi-k2-7-code,lenovo-thinkstation-pgx,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
 kimi-k2-7-code,msi-edgexpert,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
@@ -1688,6 +1824,10 @@ kimi-k2-7-code,minisforum-ms-s1-max-p495,Q4_K_M,8192,566.2,564.6,0.5,does-not-fi
 kimi-k2-7-code,minisforum-ms-s1-max-64gb,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
 kimi-k2-7-code,radeon-rx-9070,Q4_K_M,8192,566.2,564.6,0.5,needs-offload,false,,,
 kimi-k2-7-code,radeon-rx-9060-xt-16gb,Q4_K_M,8192,566.2,564.6,0.5,needs-offload,false,,,
+kimi-k2-7-code,dell-creator-edition-desktop,Q4_K_M,8192,566.2,564.6,0.5,does-not-fit,false,,,
+kimi-k2-7-code,rtx-pro-5500-blackwell,Q4_K_M,8192,566.2,564.6,0.5,needs-offload,false,,,
+kimi-k2-7-code,rtx-pro-2000-blackwell,Q4_K_M,8192,566.2,564.6,0.5,needs-offload,false,,,
+kimi-k2-7-code,radeon-ai-pro-r9600,Q4_K_M,8192,566.2,564.6,0.5,needs-offload,false,,,
 kimi-k2-7-code,rtx-3060-12gb,Q4_K_M,8192,566.2,564.6,0.5,needs-offload,false,,,
 kimi-k2-7-code,rtx-3080-10gb,Q4_K_M,8192,566.2,564.6,0.5,needs-offload,false,,,
 kimi-k2-7-code,rtx-3090,Q4_K_M,8192,566.2,564.6,0.5,needs-offload,false,,,
@@ -1735,6 +1875,7 @@ llama-3-1-8b,hp-z2-mini-g1a,Q8_0,32768,12.9,7.9,4,fits,false,,,
 llama-3-1-8b,corsair-ai-workstation-300,Q8_0,32768,12.9,7.9,4,fits,false,,,
 llama-3-1-8b,bosgame-m5,Q8_0,32768,12.9,7.9,4,fits,false,,,
 llama-3-1-8b,framework-desktop-395-128gb,Q8_0,32768,12.9,7.9,4,fits,false,,,
+llama-3-1-8b,framework-desktop-395-64gb,Q8_0,32768,12.9,7.9,4,fits,false,,,
 llama-3-1-8b,dell-pro-max-gb10,Q8_0,32768,12.9,7.9,4,fits,false,,,
 llama-3-1-8b,lenovo-thinkstation-pgx,Q8_0,32768,12.9,7.9,4,fits,false,,,
 llama-3-1-8b,msi-edgexpert,Q8_0,32768,12.9,7.9,4,fits,false,,,
@@ -1749,6 +1890,10 @@ llama-3-1-8b,minisforum-ms-s1-max-p495,Q8_0,32768,12.9,7.9,4,fits,false,,,
 llama-3-1-8b,minisforum-ms-s1-max-64gb,Q8_0,32768,12.9,7.9,4,fits,false,,,
 llama-3-1-8b,radeon-rx-9070,Q8_0,32768,12.9,7.9,4,fits,false,,,
 llama-3-1-8b,radeon-rx-9060-xt-16gb,Q8_0,32768,12.9,7.9,4,fits,false,,,
+llama-3-1-8b,dell-creator-edition-desktop,Q8_0,32768,12.9,7.9,4,fits,false,,,
+llama-3-1-8b,rtx-pro-5500-blackwell,Q8_0,32768,12.9,7.9,4,fits,false,,,
+llama-3-1-8b,rtx-pro-2000-blackwell,Q8_0,32768,12.9,7.9,4,fits,false,,,
+llama-3-1-8b,radeon-ai-pro-r9600,Q8_0,32768,12.9,7.9,4,fits,false,,,
 llama-3-1-8b,rtx-3060-12gb,Q8_0,32768,12.9,7.9,4,needs-offload,false,,,
 llama-3-1-8b,rtx-3080-10gb,Q8_0,32768,12.9,7.9,4,needs-offload,false,,,
 llama-3-1-8b,rtx-3090,Q8_0,32768,12.9,7.9,4,fits,false,,,
@@ -1796,6 +1941,7 @@ llama-3-3-70b,hp-z2-mini-g1a,Q8_0,32768,80.8,69.8,10,fits,false,,,
 llama-3-3-70b,corsair-ai-workstation-300,Q8_0,32768,80.8,69.8,10,fits,false,,,
 llama-3-3-70b,bosgame-m5,Q8_0,32768,80.8,69.8,10,fits,false,,,
 llama-3-3-70b,framework-desktop-395-128gb,Q8_0,32768,80.8,69.8,10,fits,false,,,
+llama-3-3-70b,framework-desktop-395-64gb,Q8_0,32768,80.8,69.8,10,does-not-fit,false,,,
 llama-3-3-70b,dell-pro-max-gb10,Q8_0,32768,80.8,69.8,10,fits,false,,,
 llama-3-3-70b,lenovo-thinkstation-pgx,Q8_0,32768,80.8,69.8,10,fits,false,,,
 llama-3-3-70b,msi-edgexpert,Q8_0,32768,80.8,69.8,10,fits,false,,,
@@ -1810,6 +1956,10 @@ llama-3-3-70b,minisforum-ms-s1-max-p495,Q8_0,32768,80.8,69.8,10,fits,false,,,
 llama-3-3-70b,minisforum-ms-s1-max-64gb,Q8_0,32768,80.8,69.8,10,does-not-fit,false,,,
 llama-3-3-70b,radeon-rx-9070,Q8_0,32768,80.8,69.8,10,needs-offload,false,,,
 llama-3-3-70b,radeon-rx-9060-xt-16gb,Q8_0,32768,80.8,69.8,10,needs-offload,false,,,
+llama-3-3-70b,dell-creator-edition-desktop,Q8_0,32768,80.8,69.8,10,fits,false,,,
+llama-3-3-70b,rtx-pro-5500-blackwell,Q8_0,32768,80.8,69.8,10,tight,false,,,
+llama-3-3-70b,rtx-pro-2000-blackwell,Q8_0,32768,80.8,69.8,10,needs-offload,false,,,
+llama-3-3-70b,radeon-ai-pro-r9600,Q8_0,32768,80.8,69.8,10,needs-offload,false,,,
 llama-3-3-70b,rtx-3060-12gb,Q8_0,32768,80.8,69.8,10,needs-offload,false,,,
 llama-3-3-70b,rtx-3080-10gb,Q8_0,32768,80.8,69.8,10,needs-offload,false,,,
 llama-3-3-70b,rtx-3090,Q8_0,32768,80.8,69.8,10,needs-offload,false,,,
@@ -1857,6 +2007,7 @@ qwen3-8b,hp-z2-mini-g1a,Q8_0,32768,13.6,8.1,4.5,fits,false,,,
 qwen3-8b,corsair-ai-workstation-300,Q8_0,32768,13.6,8.1,4.5,fits,false,,,
 qwen3-8b,bosgame-m5,Q8_0,32768,13.6,8.1,4.5,fits,false,,,
 qwen3-8b,framework-desktop-395-128gb,Q8_0,32768,13.6,8.1,4.5,fits,false,,,
+qwen3-8b,framework-desktop-395-64gb,Q8_0,32768,13.6,8.1,4.5,fits,false,,,
 qwen3-8b,dell-pro-max-gb10,Q8_0,32768,13.6,8.1,4.5,fits,false,,,
 qwen3-8b,lenovo-thinkstation-pgx,Q8_0,32768,13.6,8.1,4.5,fits,false,,,
 qwen3-8b,msi-edgexpert,Q8_0,32768,13.6,8.1,4.5,fits,false,,,
@@ -1871,6 +2022,10 @@ qwen3-8b,minisforum-ms-s1-max-p495,Q8_0,32768,13.6,8.1,4.5,fits,false,,,
 qwen3-8b,minisforum-ms-s1-max-64gb,Q8_0,32768,13.6,8.1,4.5,fits,false,,,
 qwen3-8b,radeon-rx-9070,Q8_0,32768,13.6,8.1,4.5,fits,false,,,
 qwen3-8b,radeon-rx-9060-xt-16gb,Q8_0,32768,13.6,8.1,4.5,fits,false,,,
+qwen3-8b,dell-creator-edition-desktop,Q8_0,32768,13.6,8.1,4.5,fits,false,,,
+qwen3-8b,rtx-pro-5500-blackwell,Q8_0,32768,13.6,8.1,4.5,fits,false,,,
+qwen3-8b,rtx-pro-2000-blackwell,Q8_0,32768,13.6,8.1,4.5,fits,false,,,
+qwen3-8b,radeon-ai-pro-r9600,Q8_0,32768,13.6,8.1,4.5,fits,false,,,
 qwen3-8b,rtx-3060-12gb,Q8_0,32768,13.6,8.1,4.5,needs-offload,false,,,
 qwen3-8b,rtx-3080-10gb,Q8_0,32768,13.6,8.1,4.5,needs-offload,false,,,
 qwen3-8b,rtx-3090,Q8_0,32768,13.6,8.1,4.5,fits,false,,,
@@ -1918,6 +2073,7 @@ qwen3-32b,hp-z2-mini-g1a,Q8_0,32768,41.5,32.5,8,fits,false,,,
 qwen3-32b,corsair-ai-workstation-300,Q8_0,32768,41.5,32.5,8,fits,false,,,
 qwen3-32b,bosgame-m5,Q8_0,32768,41.5,32.5,8,fits,false,,,
 qwen3-32b,framework-desktop-395-128gb,Q8_0,32768,41.5,32.5,8,fits,false,,,
+qwen3-32b,framework-desktop-395-64gb,Q8_0,32768,41.5,32.5,8,fits,false,,,
 qwen3-32b,dell-pro-max-gb10,Q8_0,32768,41.5,32.5,8,fits,false,,,
 qwen3-32b,lenovo-thinkstation-pgx,Q8_0,32768,41.5,32.5,8,fits,false,,,
 qwen3-32b,msi-edgexpert,Q8_0,32768,41.5,32.5,8,fits,false,,,
@@ -1932,6 +2088,10 @@ qwen3-32b,minisforum-ms-s1-max-p495,Q8_0,32768,41.5,32.5,8,fits,false,,,
 qwen3-32b,minisforum-ms-s1-max-64gb,Q8_0,32768,41.5,32.5,8,fits,false,,,
 qwen3-32b,radeon-rx-9070,Q8_0,32768,41.5,32.5,8,needs-offload,false,,,
 qwen3-32b,radeon-rx-9060-xt-16gb,Q8_0,32768,41.5,32.5,8,needs-offload,false,,,
+qwen3-32b,dell-creator-edition-desktop,Q8_0,32768,41.5,32.5,8,fits,false,,,
+qwen3-32b,rtx-pro-5500-blackwell,Q8_0,32768,41.5,32.5,8,fits,false,,,
+qwen3-32b,rtx-pro-2000-blackwell,Q8_0,32768,41.5,32.5,8,needs-offload,false,,,
+qwen3-32b,radeon-ai-pro-r9600,Q8_0,32768,41.5,32.5,8,needs-offload,false,,,
 qwen3-32b,rtx-3060-12gb,Q8_0,32768,41.5,32.5,8,needs-offload,false,,,
 qwen3-32b,rtx-3080-10gb,Q8_0,32768,41.5,32.5,8,needs-offload,false,,,
 qwen3-32b,rtx-3090,Q8_0,32768,41.5,32.5,8,needs-offload,false,,,
@@ -1979,6 +2139,7 @@ qwen3-30b-a3b,hp-z2-mini-g1a,Q8_0,32768,34.2,30.2,3,fits,false,,,
 qwen3-30b-a3b,corsair-ai-workstation-300,Q8_0,32768,34.2,30.2,3,fits,false,,,
 qwen3-30b-a3b,bosgame-m5,Q8_0,32768,34.2,30.2,3,fits,false,,,
 qwen3-30b-a3b,framework-desktop-395-128gb,Q8_0,32768,34.2,30.2,3,fits,false,,,
+qwen3-30b-a3b,framework-desktop-395-64gb,Q8_0,32768,34.2,30.2,3,fits,false,,,
 qwen3-30b-a3b,dell-pro-max-gb10,Q8_0,32768,34.2,30.2,3,fits,false,,,
 qwen3-30b-a3b,lenovo-thinkstation-pgx,Q8_0,32768,34.2,30.2,3,fits,false,,,
 qwen3-30b-a3b,msi-edgexpert,Q8_0,32768,34.2,30.2,3,fits,false,,,
@@ -1993,6 +2154,10 @@ qwen3-30b-a3b,minisforum-ms-s1-max-p495,Q8_0,32768,34.2,30.2,3,fits,false,,,
 qwen3-30b-a3b,minisforum-ms-s1-max-64gb,Q8_0,32768,34.2,30.2,3,fits,false,,,
 qwen3-30b-a3b,radeon-rx-9070,Q8_0,32768,34.2,30.2,3,needs-offload,false,,,
 qwen3-30b-a3b,radeon-rx-9060-xt-16gb,Q8_0,32768,34.2,30.2,3,needs-offload,false,,,
+qwen3-30b-a3b,dell-creator-edition-desktop,Q8_0,32768,34.2,30.2,3,fits,false,,,
+qwen3-30b-a3b,rtx-pro-5500-blackwell,Q8_0,32768,34.2,30.2,3,fits,false,,,
+qwen3-30b-a3b,rtx-pro-2000-blackwell,Q8_0,32768,34.2,30.2,3,needs-offload,false,,,
+qwen3-30b-a3b,radeon-ai-pro-r9600,Q8_0,32768,34.2,30.2,3,needs-offload,false,,,
 qwen3-30b-a3b,rtx-3060-12gb,Q8_0,32768,34.2,30.2,3,needs-offload,false,,,
 qwen3-30b-a3b,rtx-3080-10gb,Q8_0,32768,34.2,30.2,3,needs-offload,false,,,
 qwen3-30b-a3b,rtx-3090,Q8_0,32768,34.2,30.2,3,needs-offload,false,,,
@@ -2040,6 +2205,7 @@ qwen3-235b-a22b,hp-z2-mini-g1a,Q8_0,32768,239.4,232.5,5.9,does-not-fit,false,,,
 qwen3-235b-a22b,corsair-ai-workstation-300,Q8_0,32768,239.4,232.5,5.9,does-not-fit,false,,,
 qwen3-235b-a22b,bosgame-m5,Q8_0,32768,239.4,232.5,5.9,does-not-fit,false,,,
 qwen3-235b-a22b,framework-desktop-395-128gb,Q8_0,32768,239.4,232.5,5.9,does-not-fit,false,,,
+qwen3-235b-a22b,framework-desktop-395-64gb,Q8_0,32768,239.4,232.5,5.9,does-not-fit,false,,,
 qwen3-235b-a22b,dell-pro-max-gb10,Q8_0,32768,239.4,232.5,5.9,does-not-fit,false,,,
 qwen3-235b-a22b,lenovo-thinkstation-pgx,Q8_0,32768,239.4,232.5,5.9,does-not-fit,false,,,
 qwen3-235b-a22b,msi-edgexpert,Q8_0,32768,239.4,232.5,5.9,does-not-fit,false,,,
@@ -2054,6 +2220,10 @@ qwen3-235b-a22b,minisforum-ms-s1-max-p495,Q8_0,32768,239.4,232.5,5.9,does-not-fi
 qwen3-235b-a22b,minisforum-ms-s1-max-64gb,Q8_0,32768,239.4,232.5,5.9,does-not-fit,false,,,
 qwen3-235b-a22b,radeon-rx-9070,Q8_0,32768,239.4,232.5,5.9,needs-offload,false,,,
 qwen3-235b-a22b,radeon-rx-9060-xt-16gb,Q8_0,32768,239.4,232.5,5.9,needs-offload,false,,,
+qwen3-235b-a22b,dell-creator-edition-desktop,Q8_0,32768,239.4,232.5,5.9,does-not-fit,false,,,
+qwen3-235b-a22b,rtx-pro-5500-blackwell,Q8_0,32768,239.4,232.5,5.9,needs-offload,false,,,
+qwen3-235b-a22b,rtx-pro-2000-blackwell,Q8_0,32768,239.4,232.5,5.9,needs-offload,false,,,
+qwen3-235b-a22b,radeon-ai-pro-r9600,Q8_0,32768,239.4,232.5,5.9,needs-offload,false,,,
 qwen3-235b-a22b,rtx-3060-12gb,Q8_0,32768,239.4,232.5,5.9,needs-offload,false,,,
 qwen3-235b-a22b,rtx-3080-10gb,Q8_0,32768,239.4,232.5,5.9,needs-offload,false,,,
 qwen3-235b-a22b,rtx-3090,Q8_0,32768,239.4,232.5,5.9,needs-offload,false,,,
@@ -2101,6 +2271,7 @@ gpt-oss-20b,hp-z2-mini-g1a,Q8_0,32768,22.5,20.8,0.8,fits,false,,,
 gpt-oss-20b,corsair-ai-workstation-300,Q8_0,32768,22.5,20.8,0.8,fits,false,,,
 gpt-oss-20b,bosgame-m5,Q8_0,32768,22.5,20.8,0.8,fits,false,,,
 gpt-oss-20b,framework-desktop-395-128gb,Q8_0,32768,22.5,20.8,0.8,fits,false,,,
+gpt-oss-20b,framework-desktop-395-64gb,Q8_0,32768,22.5,20.8,0.8,fits,false,,,
 gpt-oss-20b,dell-pro-max-gb10,Q8_0,32768,22.5,20.8,0.8,fits,false,,,
 gpt-oss-20b,lenovo-thinkstation-pgx,Q8_0,32768,22.5,20.8,0.8,fits,false,,,
 gpt-oss-20b,msi-edgexpert,Q8_0,32768,22.5,20.8,0.8,fits,false,,,
@@ -2115,6 +2286,10 @@ gpt-oss-20b,minisforum-ms-s1-max-p495,Q8_0,32768,22.5,20.8,0.8,fits,false,,,
 gpt-oss-20b,minisforum-ms-s1-max-64gb,Q8_0,32768,22.5,20.8,0.8,fits,false,,,
 gpt-oss-20b,radeon-rx-9070,Q8_0,32768,22.5,20.8,0.8,needs-offload,false,,,
 gpt-oss-20b,radeon-rx-9060-xt-16gb,Q8_0,32768,22.5,20.8,0.8,needs-offload,false,,,
+gpt-oss-20b,dell-creator-edition-desktop,Q8_0,32768,22.5,20.8,0.8,fits,false,,,
+gpt-oss-20b,rtx-pro-5500-blackwell,Q8_0,32768,22.5,20.8,0.8,fits,false,,,
+gpt-oss-20b,rtx-pro-2000-blackwell,Q8_0,32768,22.5,20.8,0.8,needs-offload,false,,,
+gpt-oss-20b,radeon-ai-pro-r9600,Q8_0,32768,22.5,20.8,0.8,fits,false,,,
 gpt-oss-20b,rtx-3060-12gb,Q8_0,32768,22.5,20.8,0.8,needs-offload,false,,,
 gpt-oss-20b,rtx-3080-10gb,Q8_0,32768,22.5,20.8,0.8,needs-offload,false,,,
 gpt-oss-20b,rtx-3090,Q8_0,32768,22.5,20.8,0.8,tight,false,,,
@@ -2162,6 +2337,7 @@ gpt-oss-120b,hp-z2-mini-g1a,Q8_0,32768,117.9,115.8,1.1,does-not-fit,false,,,
 gpt-oss-120b,corsair-ai-workstation-300,Q8_0,32768,117.9,115.8,1.1,does-not-fit,false,,,
 gpt-oss-120b,bosgame-m5,Q8_0,32768,117.9,115.8,1.1,tight,false,,,
 gpt-oss-120b,framework-desktop-395-128gb,Q8_0,32768,117.9,115.8,1.1,tight,false,,,
+gpt-oss-120b,framework-desktop-395-64gb,Q8_0,32768,117.9,115.8,1.1,does-not-fit,false,,,
 gpt-oss-120b,dell-pro-max-gb10,Q8_0,32768,117.9,115.8,1.1,tight,false,,,
 gpt-oss-120b,lenovo-thinkstation-pgx,Q8_0,32768,117.9,115.8,1.1,tight,false,,,
 gpt-oss-120b,msi-edgexpert,Q8_0,32768,117.9,115.8,1.1,tight,false,,,
@@ -2176,6 +2352,10 @@ gpt-oss-120b,minisforum-ms-s1-max-p495,Q8_0,32768,117.9,115.8,1.1,fits,false,,,
 gpt-oss-120b,minisforum-ms-s1-max-64gb,Q8_0,32768,117.9,115.8,1.1,does-not-fit,false,,,
 gpt-oss-120b,radeon-rx-9070,Q8_0,32768,117.9,115.8,1.1,needs-offload,false,,,
 gpt-oss-120b,radeon-rx-9060-xt-16gb,Q8_0,32768,117.9,115.8,1.1,needs-offload,false,,,
+gpt-oss-120b,dell-creator-edition-desktop,Q8_0,32768,117.9,115.8,1.1,tight,false,,,
+gpt-oss-120b,rtx-pro-5500-blackwell,Q8_0,32768,117.9,115.8,1.1,needs-offload,false,,,
+gpt-oss-120b,rtx-pro-2000-blackwell,Q8_0,32768,117.9,115.8,1.1,needs-offload,false,,,
+gpt-oss-120b,radeon-ai-pro-r9600,Q8_0,32768,117.9,115.8,1.1,needs-offload,false,,,
 gpt-oss-120b,rtx-3060-12gb,Q8_0,32768,117.9,115.8,1.1,needs-offload,false,,,
 gpt-oss-120b,rtx-3080-10gb,Q8_0,32768,117.9,115.8,1.1,needs-offload,false,,,
 gpt-oss-120b,rtx-3090,Q8_0,32768,117.9,115.8,1.1,needs-offload,false,,,
@@ -2223,6 +2403,7 @@ gemma-3-27b,hp-z2-mini-g1a,Q8_0,32768,31,27.1,2.9,fits,false,,,
 gemma-3-27b,corsair-ai-workstation-300,Q8_0,32768,31,27.1,2.9,fits,false,,,
 gemma-3-27b,bosgame-m5,Q8_0,32768,31,27.1,2.9,fits,false,,,
 gemma-3-27b,framework-desktop-395-128gb,Q8_0,32768,31,27.1,2.9,fits,false,,,
+gemma-3-27b,framework-desktop-395-64gb,Q8_0,32768,31,27.1,2.9,fits,false,,,
 gemma-3-27b,dell-pro-max-gb10,Q8_0,32768,31,27.1,2.9,fits,false,,,
 gemma-3-27b,lenovo-thinkstation-pgx,Q8_0,32768,31,27.1,2.9,fits,false,,,
 gemma-3-27b,msi-edgexpert,Q8_0,32768,31,27.1,2.9,fits,false,,,
@@ -2237,6 +2418,10 @@ gemma-3-27b,minisforum-ms-s1-max-p495,Q8_0,32768,31,27.1,2.9,fits,false,,,
 gemma-3-27b,minisforum-ms-s1-max-64gb,Q8_0,32768,31,27.1,2.9,fits,false,,,
 gemma-3-27b,radeon-rx-9070,Q8_0,32768,31,27.1,2.9,needs-offload,false,,,
 gemma-3-27b,radeon-rx-9060-xt-16gb,Q8_0,32768,31,27.1,2.9,needs-offload,false,,,
+gemma-3-27b,dell-creator-edition-desktop,Q8_0,32768,31,27.1,2.9,fits,false,,,
+gemma-3-27b,rtx-pro-5500-blackwell,Q8_0,32768,31,27.1,2.9,fits,false,,,
+gemma-3-27b,rtx-pro-2000-blackwell,Q8_0,32768,31,27.1,2.9,needs-offload,false,,,
+gemma-3-27b,radeon-ai-pro-r9600,Q8_0,32768,31,27.1,2.9,tight,false,,,
 gemma-3-27b,rtx-3060-12gb,Q8_0,32768,31,27.1,2.9,needs-offload,false,,,
 gemma-3-27b,rtx-3080-10gb,Q8_0,32768,31,27.1,2.9,needs-offload,false,,,
 gemma-3-27b,rtx-3090,Q8_0,32768,31,27.1,2.9,needs-offload,false,,,
@@ -2284,6 +2469,7 @@ deepseek-v3,hp-z2-mini-g1a,Q8_0,32768,667.1,664,2.1,does-not-fit,false,,,
 deepseek-v3,corsair-ai-workstation-300,Q8_0,32768,667.1,664,2.1,does-not-fit,false,,,
 deepseek-v3,bosgame-m5,Q8_0,32768,667.1,664,2.1,does-not-fit,false,,,
 deepseek-v3,framework-desktop-395-128gb,Q8_0,32768,667.1,664,2.1,does-not-fit,false,,,
+deepseek-v3,framework-desktop-395-64gb,Q8_0,32768,667.1,664,2.1,does-not-fit,false,,,
 deepseek-v3,dell-pro-max-gb10,Q8_0,32768,667.1,664,2.1,does-not-fit,false,,,
 deepseek-v3,lenovo-thinkstation-pgx,Q8_0,32768,667.1,664,2.1,does-not-fit,false,,,
 deepseek-v3,msi-edgexpert,Q8_0,32768,667.1,664,2.1,does-not-fit,false,,,
@@ -2298,6 +2484,10 @@ deepseek-v3,minisforum-ms-s1-max-p495,Q8_0,32768,667.1,664,2.1,does-not-fit,fals
 deepseek-v3,minisforum-ms-s1-max-64gb,Q8_0,32768,667.1,664,2.1,does-not-fit,false,,,
 deepseek-v3,radeon-rx-9070,Q8_0,32768,667.1,664,2.1,needs-offload,false,,,
 deepseek-v3,radeon-rx-9060-xt-16gb,Q8_0,32768,667.1,664,2.1,needs-offload,false,,,
+deepseek-v3,dell-creator-edition-desktop,Q8_0,32768,667.1,664,2.1,does-not-fit,false,,,
+deepseek-v3,rtx-pro-5500-blackwell,Q8_0,32768,667.1,664,2.1,needs-offload,false,,,
+deepseek-v3,rtx-pro-2000-blackwell,Q8_0,32768,667.1,664,2.1,needs-offload,false,,,
+deepseek-v3,radeon-ai-pro-r9600,Q8_0,32768,667.1,664,2.1,needs-offload,false,,,
 deepseek-v3,rtx-3060-12gb,Q8_0,32768,667.1,664,2.1,needs-offload,false,,,
 deepseek-v3,rtx-3080-10gb,Q8_0,32768,667.1,664,2.1,needs-offload,false,,,
 deepseek-v3,rtx-3090,Q8_0,32768,667.1,664,2.1,needs-offload,false,,,
@@ -2345,6 +2535,7 @@ kimi-k2-5,hp-z2-mini-g1a,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
 kimi-k2-5,corsair-ai-workstation-300,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
 kimi-k2-5,bosgame-m5,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
 kimi-k2-5,framework-desktop-395-128gb,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
+kimi-k2-5,framework-desktop-395-64gb,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
 kimi-k2-5,dell-pro-max-gb10,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
 kimi-k2-5,lenovo-thinkstation-pgx,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
 kimi-k2-5,msi-edgexpert,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
@@ -2359,6 +2550,10 @@ kimi-k2-5,minisforum-ms-s1-max-p495,Q8_0,32768,992.7,989.5,2.1,does-not-fit,fals
 kimi-k2-5,minisforum-ms-s1-max-64gb,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
 kimi-k2-5,radeon-rx-9070,Q8_0,32768,992.7,989.5,2.1,needs-offload,false,,,
 kimi-k2-5,radeon-rx-9060-xt-16gb,Q8_0,32768,992.7,989.5,2.1,needs-offload,false,,,
+kimi-k2-5,dell-creator-edition-desktop,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
+kimi-k2-5,rtx-pro-5500-blackwell,Q8_0,32768,992.7,989.5,2.1,needs-offload,false,,,
+kimi-k2-5,rtx-pro-2000-blackwell,Q8_0,32768,992.7,989.5,2.1,needs-offload,false,,,
+kimi-k2-5,radeon-ai-pro-r9600,Q8_0,32768,992.7,989.5,2.1,needs-offload,false,,,
 kimi-k2-5,rtx-3060-12gb,Q8_0,32768,992.7,989.5,2.1,needs-offload,false,,,
 kimi-k2-5,rtx-3080-10gb,Q8_0,32768,992.7,989.5,2.1,needs-offload,false,,,
 kimi-k2-5,rtx-3090,Q8_0,32768,992.7,989.5,2.1,needs-offload,false,,,
@@ -2406,6 +2601,7 @@ kimi-k2-6,hp-z2-mini-g1a,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
 kimi-k2-6,corsair-ai-workstation-300,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
 kimi-k2-6,bosgame-m5,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
 kimi-k2-6,framework-desktop-395-128gb,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
+kimi-k2-6,framework-desktop-395-64gb,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
 kimi-k2-6,dell-pro-max-gb10,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
 kimi-k2-6,lenovo-thinkstation-pgx,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
 kimi-k2-6,msi-edgexpert,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
@@ -2420,6 +2616,10 @@ kimi-k2-6,minisforum-ms-s1-max-p495,Q8_0,32768,992.7,989.5,2.1,does-not-fit,fals
 kimi-k2-6,minisforum-ms-s1-max-64gb,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
 kimi-k2-6,radeon-rx-9070,Q8_0,32768,992.7,989.5,2.1,needs-offload,false,,,
 kimi-k2-6,radeon-rx-9060-xt-16gb,Q8_0,32768,992.7,989.5,2.1,needs-offload,false,,,
+kimi-k2-6,dell-creator-edition-desktop,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
+kimi-k2-6,rtx-pro-5500-blackwell,Q8_0,32768,992.7,989.5,2.1,needs-offload,false,,,
+kimi-k2-6,rtx-pro-2000-blackwell,Q8_0,32768,992.7,989.5,2.1,needs-offload,false,,,
+kimi-k2-6,radeon-ai-pro-r9600,Q8_0,32768,992.7,989.5,2.1,needs-offload,false,,,
 kimi-k2-6,rtx-3060-12gb,Q8_0,32768,992.7,989.5,2.1,needs-offload,false,,,
 kimi-k2-6,rtx-3080-10gb,Q8_0,32768,992.7,989.5,2.1,needs-offload,false,,,
 kimi-k2-6,rtx-3090,Q8_0,32768,992.7,989.5,2.1,needs-offload,false,,,
@@ -2467,6 +2667,7 @@ glm-4-7-flash,hp-z2-mini-g1a,Q8_0,32768,32.3,29.7,1.7,fits,false,,,
 glm-4-7-flash,corsair-ai-workstation-300,Q8_0,32768,32.3,29.7,1.7,fits,false,,,
 glm-4-7-flash,bosgame-m5,Q8_0,32768,32.3,29.7,1.7,fits,false,,,
 glm-4-7-flash,framework-desktop-395-128gb,Q8_0,32768,32.3,29.7,1.7,fits,false,,,
+glm-4-7-flash,framework-desktop-395-64gb,Q8_0,32768,32.3,29.7,1.7,fits,false,,,
 glm-4-7-flash,dell-pro-max-gb10,Q8_0,32768,32.3,29.7,1.7,fits,false,,,
 glm-4-7-flash,lenovo-thinkstation-pgx,Q8_0,32768,32.3,29.7,1.7,fits,false,,,
 glm-4-7-flash,msi-edgexpert,Q8_0,32768,32.3,29.7,1.7,fits,false,,,
@@ -2481,6 +2682,10 @@ glm-4-7-flash,minisforum-ms-s1-max-p495,Q8_0,32768,32.3,29.7,1.7,fits,false,,,
 glm-4-7-flash,minisforum-ms-s1-max-64gb,Q8_0,32768,32.3,29.7,1.7,fits,false,,,
 glm-4-7-flash,radeon-rx-9070,Q8_0,32768,32.3,29.7,1.7,needs-offload,false,,,
 glm-4-7-flash,radeon-rx-9060-xt-16gb,Q8_0,32768,32.3,29.7,1.7,needs-offload,false,,,
+glm-4-7-flash,dell-creator-edition-desktop,Q8_0,32768,32.3,29.7,1.7,fits,false,,,
+glm-4-7-flash,rtx-pro-5500-blackwell,Q8_0,32768,32.3,29.7,1.7,fits,false,,,
+glm-4-7-flash,rtx-pro-2000-blackwell,Q8_0,32768,32.3,29.7,1.7,needs-offload,false,,,
+glm-4-7-flash,radeon-ai-pro-r9600,Q8_0,32768,32.3,29.7,1.7,needs-offload,false,,,
 glm-4-7-flash,rtx-3060-12gb,Q8_0,32768,32.3,29.7,1.7,needs-offload,false,,,
 glm-4-7-flash,rtx-3080-10gb,Q8_0,32768,32.3,29.7,1.7,needs-offload,false,,,
 glm-4-7-flash,rtx-3090,Q8_0,32768,32.3,29.7,1.7,needs-offload,false,,,
@@ -2528,6 +2733,7 @@ mistral-medium-3-5-128b,hp-z2-mini-g1a,Q8_0,32768,138.7,126.7,11,does-not-fit,fa
 mistral-medium-3-5-128b,corsair-ai-workstation-300,Q8_0,32768,138.7,126.7,11,does-not-fit,false,,,
 mistral-medium-3-5-128b,bosgame-m5,Q8_0,32768,138.7,126.7,11,does-not-fit,false,,,
 mistral-medium-3-5-128b,framework-desktop-395-128gb,Q8_0,32768,138.7,126.7,11,does-not-fit,false,,,
+mistral-medium-3-5-128b,framework-desktop-395-64gb,Q8_0,32768,138.7,126.7,11,does-not-fit,false,,,
 mistral-medium-3-5-128b,dell-pro-max-gb10,Q8_0,32768,138.7,126.7,11,does-not-fit,false,,,
 mistral-medium-3-5-128b,lenovo-thinkstation-pgx,Q8_0,32768,138.7,126.7,11,does-not-fit,false,,,
 mistral-medium-3-5-128b,msi-edgexpert,Q8_0,32768,138.7,126.7,11,does-not-fit,false,,,
@@ -2542,6 +2748,10 @@ mistral-medium-3-5-128b,minisforum-ms-s1-max-p495,Q8_0,32768,138.7,126.7,11,fits
 mistral-medium-3-5-128b,minisforum-ms-s1-max-64gb,Q8_0,32768,138.7,126.7,11,does-not-fit,false,,,
 mistral-medium-3-5-128b,radeon-rx-9070,Q8_0,32768,138.7,126.7,11,needs-offload,false,,,
 mistral-medium-3-5-128b,radeon-rx-9060-xt-16gb,Q8_0,32768,138.7,126.7,11,needs-offload,false,,,
+mistral-medium-3-5-128b,dell-creator-edition-desktop,Q8_0,32768,138.7,126.7,11,does-not-fit,false,,,
+mistral-medium-3-5-128b,rtx-pro-5500-blackwell,Q8_0,32768,138.7,126.7,11,needs-offload,false,,,
+mistral-medium-3-5-128b,rtx-pro-2000-blackwell,Q8_0,32768,138.7,126.7,11,needs-offload,false,,,
+mistral-medium-3-5-128b,radeon-ai-pro-r9600,Q8_0,32768,138.7,126.7,11,needs-offload,false,,,
 mistral-medium-3-5-128b,rtx-3060-12gb,Q8_0,32768,138.7,126.7,11,needs-offload,false,,,
 mistral-medium-3-5-128b,rtx-3080-10gb,Q8_0,32768,138.7,126.7,11,needs-offload,false,,,
 mistral-medium-3-5-128b,rtx-3090,Q8_0,32768,138.7,126.7,11,needs-offload,false,,,
@@ -2589,6 +2799,7 @@ qwen3-8-27b,hp-z2-mini-g1a,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
 qwen3-8-27b,corsair-ai-workstation-300,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
 qwen3-8-27b,bosgame-m5,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
 qwen3-8-27b,framework-desktop-395-128gb,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
+qwen3-8-27b,framework-desktop-395-64gb,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
 qwen3-8-27b,dell-pro-max-gb10,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
 qwen3-8-27b,lenovo-thinkstation-pgx,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
 qwen3-8-27b,msi-edgexpert,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
@@ -2603,6 +2814,10 @@ qwen3-8-27b,minisforum-ms-s1-max-p495,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
 qwen3-8-27b,minisforum-ms-s1-max-64gb,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
 qwen3-8-27b,radeon-rx-9070,Q8_0,32768,29.9,26.7,2.1,needs-offload,false,,,
 qwen3-8-27b,radeon-rx-9060-xt-16gb,Q8_0,32768,29.9,26.7,2.1,needs-offload,false,,,
+qwen3-8-27b,dell-creator-edition-desktop,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
+qwen3-8-27b,rtx-pro-5500-blackwell,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
+qwen3-8-27b,rtx-pro-2000-blackwell,Q8_0,32768,29.9,26.7,2.1,needs-offload,false,,,
+qwen3-8-27b,radeon-ai-pro-r9600,Q8_0,32768,29.9,26.7,2.1,tight,false,,,
 qwen3-8-27b,rtx-3060-12gb,Q8_0,32768,29.9,26.7,2.1,needs-offload,false,,,
 qwen3-8-27b,rtx-3080-10gb,Q8_0,32768,29.9,26.7,2.1,needs-offload,false,,,
 qwen3-8-27b,rtx-3090,Q8_0,32768,29.9,26.7,2.1,needs-offload,false,,,
@@ -2650,6 +2865,7 @@ qwen3-5-9b,hp-z2-mini-g1a,Q8_0,32768,11,8.9,1,fits,false,,,
 qwen3-5-9b,corsair-ai-workstation-300,Q8_0,32768,11,8.9,1,fits,false,,,
 qwen3-5-9b,bosgame-m5,Q8_0,32768,11,8.9,1,fits,false,,,
 qwen3-5-9b,framework-desktop-395-128gb,Q8_0,32768,11,8.9,1,fits,false,,,
+qwen3-5-9b,framework-desktop-395-64gb,Q8_0,32768,11,8.9,1,fits,false,,,
 qwen3-5-9b,dell-pro-max-gb10,Q8_0,32768,11,8.9,1,fits,false,,,
 qwen3-5-9b,lenovo-thinkstation-pgx,Q8_0,32768,11,8.9,1,fits,false,,,
 qwen3-5-9b,msi-edgexpert,Q8_0,32768,11,8.9,1,fits,false,,,
@@ -2664,6 +2880,10 @@ qwen3-5-9b,minisforum-ms-s1-max-p495,Q8_0,32768,11,8.9,1,fits,false,,,
 qwen3-5-9b,minisforum-ms-s1-max-64gb,Q8_0,32768,11,8.9,1,fits,false,,,
 qwen3-5-9b,radeon-rx-9070,Q8_0,32768,11,8.9,1,fits,false,,,
 qwen3-5-9b,radeon-rx-9060-xt-16gb,Q8_0,32768,11,8.9,1,fits,false,,,
+qwen3-5-9b,dell-creator-edition-desktop,Q8_0,32768,11,8.9,1,fits,false,,,
+qwen3-5-9b,rtx-pro-5500-blackwell,Q8_0,32768,11,8.9,1,fits,false,,,
+qwen3-5-9b,rtx-pro-2000-blackwell,Q8_0,32768,11,8.9,1,fits,false,,,
+qwen3-5-9b,radeon-ai-pro-r9600,Q8_0,32768,11,8.9,1,fits,false,,,
 qwen3-5-9b,rtx-3060-12gb,Q8_0,32768,11,8.9,1,tight,false,,,
 qwen3-5-9b,rtx-3080-10gb,Q8_0,32768,11,8.9,1,needs-offload,false,,,
 qwen3-5-9b,rtx-3090,Q8_0,32768,11,8.9,1,fits,false,,,
@@ -2711,6 +2931,7 @@ qwen3-6-35b-a3b,hp-z2-mini-g1a,Q8_0,32768,36.3,34.6,0.7,fits,false,,,
 qwen3-6-35b-a3b,corsair-ai-workstation-300,Q8_0,32768,36.3,34.6,0.7,fits,false,,,
 qwen3-6-35b-a3b,bosgame-m5,Q8_0,32768,36.3,34.6,0.7,fits,false,,,
 qwen3-6-35b-a3b,framework-desktop-395-128gb,Q8_0,32768,36.3,34.6,0.7,fits,false,,,
+qwen3-6-35b-a3b,framework-desktop-395-64gb,Q8_0,32768,36.3,34.6,0.7,fits,false,,,
 qwen3-6-35b-a3b,dell-pro-max-gb10,Q8_0,32768,36.3,34.6,0.7,fits,false,,,
 qwen3-6-35b-a3b,lenovo-thinkstation-pgx,Q8_0,32768,36.3,34.6,0.7,fits,false,,,
 qwen3-6-35b-a3b,msi-edgexpert,Q8_0,32768,36.3,34.6,0.7,fits,false,,,
@@ -2725,6 +2946,10 @@ qwen3-6-35b-a3b,minisforum-ms-s1-max-p495,Q8_0,32768,36.3,34.6,0.7,fits,false,,,
 qwen3-6-35b-a3b,minisforum-ms-s1-max-64gb,Q8_0,32768,36.3,34.6,0.7,fits,false,,,
 qwen3-6-35b-a3b,radeon-rx-9070,Q8_0,32768,36.3,34.6,0.7,needs-offload,false,,,
 qwen3-6-35b-a3b,radeon-rx-9060-xt-16gb,Q8_0,32768,36.3,34.6,0.7,needs-offload,false,,,
+qwen3-6-35b-a3b,dell-creator-edition-desktop,Q8_0,32768,36.3,34.6,0.7,fits,false,,,
+qwen3-6-35b-a3b,rtx-pro-5500-blackwell,Q8_0,32768,36.3,34.6,0.7,fits,false,,,
+qwen3-6-35b-a3b,rtx-pro-2000-blackwell,Q8_0,32768,36.3,34.6,0.7,needs-offload,false,,,
+qwen3-6-35b-a3b,radeon-ai-pro-r9600,Q8_0,32768,36.3,34.6,0.7,needs-offload,false,,,
 qwen3-6-35b-a3b,rtx-3060-12gb,Q8_0,32768,36.3,34.6,0.7,needs-offload,false,,,
 qwen3-6-35b-a3b,rtx-3080-10gb,Q8_0,32768,36.3,34.6,0.7,needs-offload,false,,,
 qwen3-6-35b-a3b,rtx-3090,Q8_0,32768,36.3,34.6,0.7,needs-offload,false,,,
@@ -2772,6 +2997,7 @@ qwen3-6-27b,hp-z2-mini-g1a,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
 qwen3-6-27b,corsair-ai-workstation-300,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
 qwen3-6-27b,bosgame-m5,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
 qwen3-6-27b,framework-desktop-395-128gb,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
+qwen3-6-27b,framework-desktop-395-64gb,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
 qwen3-6-27b,dell-pro-max-gb10,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
 qwen3-6-27b,lenovo-thinkstation-pgx,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
 qwen3-6-27b,msi-edgexpert,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
@@ -2786,6 +3012,10 @@ qwen3-6-27b,minisforum-ms-s1-max-p495,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
 qwen3-6-27b,minisforum-ms-s1-max-64gb,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
 qwen3-6-27b,radeon-rx-9070,Q8_0,32768,29.9,26.7,2.1,needs-offload,false,,,
 qwen3-6-27b,radeon-rx-9060-xt-16gb,Q8_0,32768,29.9,26.7,2.1,needs-offload,false,,,
+qwen3-6-27b,dell-creator-edition-desktop,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
+qwen3-6-27b,rtx-pro-5500-blackwell,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
+qwen3-6-27b,rtx-pro-2000-blackwell,Q8_0,32768,29.9,26.7,2.1,needs-offload,false,,,
+qwen3-6-27b,radeon-ai-pro-r9600,Q8_0,32768,29.9,26.7,2.1,tight,false,,,
 qwen3-6-27b,rtx-3060-12gb,Q8_0,32768,29.9,26.7,2.1,needs-offload,false,,,
 qwen3-6-27b,rtx-3080-10gb,Q8_0,32768,29.9,26.7,2.1,needs-offload,false,,,
 qwen3-6-27b,rtx-3090,Q8_0,32768,29.9,26.7,2.1,needs-offload,false,,,
@@ -2833,6 +3063,7 @@ gemma-4-31b,hp-z2-mini-g1a,Q8_0,32768,34.7,30.4,3.3,fits,false,,,
 gemma-4-31b,corsair-ai-workstation-300,Q8_0,32768,34.7,30.4,3.3,fits,false,,,
 gemma-4-31b,bosgame-m5,Q8_0,32768,34.7,30.4,3.3,fits,false,,,
 gemma-4-31b,framework-desktop-395-128gb,Q8_0,32768,34.7,30.4,3.3,fits,false,,,
+gemma-4-31b,framework-desktop-395-64gb,Q8_0,32768,34.7,30.4,3.3,fits,false,,,
 gemma-4-31b,dell-pro-max-gb10,Q8_0,32768,34.7,30.4,3.3,fits,false,,,
 gemma-4-31b,lenovo-thinkstation-pgx,Q8_0,32768,34.7,30.4,3.3,fits,false,,,
 gemma-4-31b,msi-edgexpert,Q8_0,32768,34.7,30.4,3.3,fits,false,,,
@@ -2847,6 +3078,10 @@ gemma-4-31b,minisforum-ms-s1-max-p495,Q8_0,32768,34.7,30.4,3.3,fits,false,,,
 gemma-4-31b,minisforum-ms-s1-max-64gb,Q8_0,32768,34.7,30.4,3.3,fits,false,,,
 gemma-4-31b,radeon-rx-9070,Q8_0,32768,34.7,30.4,3.3,needs-offload,false,,,
 gemma-4-31b,radeon-rx-9060-xt-16gb,Q8_0,32768,34.7,30.4,3.3,needs-offload,false,,,
+gemma-4-31b,dell-creator-edition-desktop,Q8_0,32768,34.7,30.4,3.3,fits,false,,,
+gemma-4-31b,rtx-pro-5500-blackwell,Q8_0,32768,34.7,30.4,3.3,fits,false,,,
+gemma-4-31b,rtx-pro-2000-blackwell,Q8_0,32768,34.7,30.4,3.3,needs-offload,false,,,
+gemma-4-31b,radeon-ai-pro-r9600,Q8_0,32768,34.7,30.4,3.3,needs-offload,false,,,
 gemma-4-31b,rtx-3060-12gb,Q8_0,32768,34.7,30.4,3.3,needs-offload,false,,,
 gemma-4-31b,rtx-3080-10gb,Q8_0,32768,34.7,30.4,3.3,needs-offload,false,,,
 gemma-4-31b,rtx-3090,Q8_0,32768,34.7,30.4,3.3,needs-offload,false,,,
@@ -2894,6 +3129,7 @@ gemma-4-26b-a4b,hp-z2-mini-g1a,Q8_0,32768,26.8,24.9,0.8,fits,false,,,
 gemma-4-26b-a4b,corsair-ai-workstation-300,Q8_0,32768,26.8,24.9,0.8,fits,false,,,
 gemma-4-26b-a4b,bosgame-m5,Q8_0,32768,26.8,24.9,0.8,fits,false,,,
 gemma-4-26b-a4b,framework-desktop-395-128gb,Q8_0,32768,26.8,24.9,0.8,fits,false,,,
+gemma-4-26b-a4b,framework-desktop-395-64gb,Q8_0,32768,26.8,24.9,0.8,fits,false,,,
 gemma-4-26b-a4b,dell-pro-max-gb10,Q8_0,32768,26.8,24.9,0.8,fits,false,,,
 gemma-4-26b-a4b,lenovo-thinkstation-pgx,Q8_0,32768,26.8,24.9,0.8,fits,false,,,
 gemma-4-26b-a4b,msi-edgexpert,Q8_0,32768,26.8,24.9,0.8,fits,false,,,
@@ -2908,6 +3144,10 @@ gemma-4-26b-a4b,minisforum-ms-s1-max-p495,Q8_0,32768,26.8,24.9,0.8,fits,false,,,
 gemma-4-26b-a4b,minisforum-ms-s1-max-64gb,Q8_0,32768,26.8,24.9,0.8,fits,false,,,
 gemma-4-26b-a4b,radeon-rx-9070,Q8_0,32768,26.8,24.9,0.8,needs-offload,false,,,
 gemma-4-26b-a4b,radeon-rx-9060-xt-16gb,Q8_0,32768,26.8,24.9,0.8,needs-offload,false,,,
+gemma-4-26b-a4b,dell-creator-edition-desktop,Q8_0,32768,26.8,24.9,0.8,fits,false,,,
+gemma-4-26b-a4b,rtx-pro-5500-blackwell,Q8_0,32768,26.8,24.9,0.8,fits,false,,,
+gemma-4-26b-a4b,rtx-pro-2000-blackwell,Q8_0,32768,26.8,24.9,0.8,needs-offload,false,,,
+gemma-4-26b-a4b,radeon-ai-pro-r9600,Q8_0,32768,26.8,24.9,0.8,fits,false,,,
 gemma-4-26b-a4b,rtx-3060-12gb,Q8_0,32768,26.8,24.9,0.8,needs-offload,false,,,
 gemma-4-26b-a4b,rtx-3080-10gb,Q8_0,32768,26.8,24.9,0.8,needs-offload,false,,,
 gemma-4-26b-a4b,rtx-3090,Q8_0,32768,26.8,24.9,0.8,needs-offload,false,,,
@@ -2955,6 +3195,7 @@ gemma-4-12b,hp-z2-mini-g1a,Q8_0,32768,13.6,11.8,0.8,fits,false,,,
 gemma-4-12b,corsair-ai-workstation-300,Q8_0,32768,13.6,11.8,0.8,fits,false,,,
 gemma-4-12b,bosgame-m5,Q8_0,32768,13.6,11.8,0.8,fits,false,,,
 gemma-4-12b,framework-desktop-395-128gb,Q8_0,32768,13.6,11.8,0.8,fits,false,,,
+gemma-4-12b,framework-desktop-395-64gb,Q8_0,32768,13.6,11.8,0.8,fits,false,,,
 gemma-4-12b,dell-pro-max-gb10,Q8_0,32768,13.6,11.8,0.8,fits,false,,,
 gemma-4-12b,lenovo-thinkstation-pgx,Q8_0,32768,13.6,11.8,0.8,fits,false,,,
 gemma-4-12b,msi-edgexpert,Q8_0,32768,13.6,11.8,0.8,fits,false,,,
@@ -2969,6 +3210,10 @@ gemma-4-12b,minisforum-ms-s1-max-p495,Q8_0,32768,13.6,11.8,0.8,fits,false,,,
 gemma-4-12b,minisforum-ms-s1-max-64gb,Q8_0,32768,13.6,11.8,0.8,fits,false,,,
 gemma-4-12b,radeon-rx-9070,Q8_0,32768,13.6,11.8,0.8,fits,false,,,
 gemma-4-12b,radeon-rx-9060-xt-16gb,Q8_0,32768,13.6,11.8,0.8,fits,false,,,
+gemma-4-12b,dell-creator-edition-desktop,Q8_0,32768,13.6,11.8,0.8,fits,false,,,
+gemma-4-12b,rtx-pro-5500-blackwell,Q8_0,32768,13.6,11.8,0.8,fits,false,,,
+gemma-4-12b,rtx-pro-2000-blackwell,Q8_0,32768,13.6,11.8,0.8,fits,false,,,
+gemma-4-12b,radeon-ai-pro-r9600,Q8_0,32768,13.6,11.8,0.8,fits,false,,,
 gemma-4-12b,rtx-3060-12gb,Q8_0,32768,13.6,11.8,0.8,needs-offload,false,,,
 gemma-4-12b,rtx-3080-10gb,Q8_0,32768,13.6,11.8,0.8,needs-offload,false,,,
 gemma-4-12b,rtx-3090,Q8_0,32768,13.6,11.8,0.8,fits,false,,,
@@ -3016,6 +3261,7 @@ nemotron-3-nano-30b-a3b,hp-z2-mini-g1a,Q8_0,32768,30.9,29.7,0.2,fits,false,,,
 nemotron-3-nano-30b-a3b,corsair-ai-workstation-300,Q8_0,32768,30.9,29.7,0.2,fits,false,,,
 nemotron-3-nano-30b-a3b,bosgame-m5,Q8_0,32768,30.9,29.7,0.2,fits,false,,,
 nemotron-3-nano-30b-a3b,framework-desktop-395-128gb,Q8_0,32768,30.9,29.7,0.2,fits,false,,,
+nemotron-3-nano-30b-a3b,framework-desktop-395-64gb,Q8_0,32768,30.9,29.7,0.2,fits,false,,,
 nemotron-3-nano-30b-a3b,dell-pro-max-gb10,Q8_0,32768,30.9,29.7,0.2,fits,false,,,
 nemotron-3-nano-30b-a3b,lenovo-thinkstation-pgx,Q8_0,32768,30.9,29.7,0.2,fits,false,,,
 nemotron-3-nano-30b-a3b,msi-edgexpert,Q8_0,32768,30.9,29.7,0.2,fits,false,,,
@@ -3030,6 +3276,10 @@ nemotron-3-nano-30b-a3b,minisforum-ms-s1-max-p495,Q8_0,32768,30.9,29.7,0.2,fits,
 nemotron-3-nano-30b-a3b,minisforum-ms-s1-max-64gb,Q8_0,32768,30.9,29.7,0.2,fits,false,,,
 nemotron-3-nano-30b-a3b,radeon-rx-9070,Q8_0,32768,30.9,29.7,0.2,needs-offload,false,,,
 nemotron-3-nano-30b-a3b,radeon-rx-9060-xt-16gb,Q8_0,32768,30.9,29.7,0.2,needs-offload,false,,,
+nemotron-3-nano-30b-a3b,dell-creator-edition-desktop,Q8_0,32768,30.9,29.7,0.2,fits,false,,,
+nemotron-3-nano-30b-a3b,rtx-pro-5500-blackwell,Q8_0,32768,30.9,29.7,0.2,fits,false,,,
+nemotron-3-nano-30b-a3b,rtx-pro-2000-blackwell,Q8_0,32768,30.9,29.7,0.2,needs-offload,false,,,
+nemotron-3-nano-30b-a3b,radeon-ai-pro-r9600,Q8_0,32768,30.9,29.7,0.2,tight,false,,,
 nemotron-3-nano-30b-a3b,rtx-3060-12gb,Q8_0,32768,30.9,29.7,0.2,needs-offload,false,,,
 nemotron-3-nano-30b-a3b,rtx-3080-10gb,Q8_0,32768,30.9,29.7,0.2,needs-offload,false,,,
 nemotron-3-nano-30b-a3b,rtx-3090,Q8_0,32768,30.9,29.7,0.2,needs-offload,false,,,
@@ -3077,6 +3327,7 @@ nemotron-3-super-120b-a12b,hp-z2-mini-g1a,Q8_0,32768,120.1,118.7,0.4,does-not-fi
 nemotron-3-super-120b-a12b,corsair-ai-workstation-300,Q8_0,32768,120.1,118.7,0.4,does-not-fit,false,,,
 nemotron-3-super-120b-a12b,bosgame-m5,Q8_0,32768,120.1,118.7,0.4,tight,false,,,
 nemotron-3-super-120b-a12b,framework-desktop-395-128gb,Q8_0,32768,120.1,118.7,0.4,tight,false,,,
+nemotron-3-super-120b-a12b,framework-desktop-395-64gb,Q8_0,32768,120.1,118.7,0.4,does-not-fit,false,,,
 nemotron-3-super-120b-a12b,dell-pro-max-gb10,Q8_0,32768,120.1,118.7,0.4,tight,false,,,
 nemotron-3-super-120b-a12b,lenovo-thinkstation-pgx,Q8_0,32768,120.1,118.7,0.4,tight,false,,,
 nemotron-3-super-120b-a12b,msi-edgexpert,Q8_0,32768,120.1,118.7,0.4,tight,false,,,
@@ -3091,6 +3342,10 @@ nemotron-3-super-120b-a12b,minisforum-ms-s1-max-p495,Q8_0,32768,120.1,118.7,0.4,
 nemotron-3-super-120b-a12b,minisforum-ms-s1-max-64gb,Q8_0,32768,120.1,118.7,0.4,does-not-fit,false,,,
 nemotron-3-super-120b-a12b,radeon-rx-9070,Q8_0,32768,120.1,118.7,0.4,needs-offload,false,,,
 nemotron-3-super-120b-a12b,radeon-rx-9060-xt-16gb,Q8_0,32768,120.1,118.7,0.4,needs-offload,false,,,
+nemotron-3-super-120b-a12b,dell-creator-edition-desktop,Q8_0,32768,120.1,118.7,0.4,tight,false,,,
+nemotron-3-super-120b-a12b,rtx-pro-5500-blackwell,Q8_0,32768,120.1,118.7,0.4,needs-offload,false,,,
+nemotron-3-super-120b-a12b,rtx-pro-2000-blackwell,Q8_0,32768,120.1,118.7,0.4,needs-offload,false,,,
+nemotron-3-super-120b-a12b,radeon-ai-pro-r9600,Q8_0,32768,120.1,118.7,0.4,needs-offload,false,,,
 nemotron-3-super-120b-a12b,rtx-3060-12gb,Q8_0,32768,120.1,118.7,0.4,needs-offload,false,,,
 nemotron-3-super-120b-a12b,rtx-3080-10gb,Q8_0,32768,120.1,118.7,0.4,needs-offload,false,,,
 nemotron-3-super-120b-a12b,rtx-3090,Q8_0,32768,120.1,118.7,0.4,needs-offload,false,,,
@@ -3138,6 +3393,7 @@ qwen3-5-27b,hp-z2-mini-g1a,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
 qwen3-5-27b,corsair-ai-workstation-300,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
 qwen3-5-27b,bosgame-m5,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
 qwen3-5-27b,framework-desktop-395-128gb,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
+qwen3-5-27b,framework-desktop-395-64gb,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
 qwen3-5-27b,dell-pro-max-gb10,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
 qwen3-5-27b,lenovo-thinkstation-pgx,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
 qwen3-5-27b,msi-edgexpert,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
@@ -3152,6 +3408,10 @@ qwen3-5-27b,minisforum-ms-s1-max-p495,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
 qwen3-5-27b,minisforum-ms-s1-max-64gb,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
 qwen3-5-27b,radeon-rx-9070,Q8_0,32768,29.9,26.7,2.1,needs-offload,false,,,
 qwen3-5-27b,radeon-rx-9060-xt-16gb,Q8_0,32768,29.9,26.7,2.1,needs-offload,false,,,
+qwen3-5-27b,dell-creator-edition-desktop,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
+qwen3-5-27b,rtx-pro-5500-blackwell,Q8_0,32768,29.9,26.7,2.1,fits,false,,,
+qwen3-5-27b,rtx-pro-2000-blackwell,Q8_0,32768,29.9,26.7,2.1,needs-offload,false,,,
+qwen3-5-27b,radeon-ai-pro-r9600,Q8_0,32768,29.9,26.7,2.1,tight,false,,,
 qwen3-5-27b,rtx-3060-12gb,Q8_0,32768,29.9,26.7,2.1,needs-offload,false,,,
 qwen3-5-27b,rtx-3080-10gb,Q8_0,32768,29.9,26.7,2.1,needs-offload,false,,,
 qwen3-5-27b,rtx-3090,Q8_0,32768,29.9,26.7,2.1,needs-offload,false,,,
@@ -3199,6 +3459,7 @@ qwen3-5-35b-a3b,hp-z2-mini-g1a,Q8_0,32768,36.3,34.6,0.7,fits,false,,,
 qwen3-5-35b-a3b,corsair-ai-workstation-300,Q8_0,32768,36.3,34.6,0.7,fits,false,,,
 qwen3-5-35b-a3b,bosgame-m5,Q8_0,32768,36.3,34.6,0.7,fits,false,,,
 qwen3-5-35b-a3b,framework-desktop-395-128gb,Q8_0,32768,36.3,34.6,0.7,fits,false,,,
+qwen3-5-35b-a3b,framework-desktop-395-64gb,Q8_0,32768,36.3,34.6,0.7,fits,false,,,
 qwen3-5-35b-a3b,dell-pro-max-gb10,Q8_0,32768,36.3,34.6,0.7,fits,false,,,
 qwen3-5-35b-a3b,lenovo-thinkstation-pgx,Q8_0,32768,36.3,34.6,0.7,fits,false,,,
 qwen3-5-35b-a3b,msi-edgexpert,Q8_0,32768,36.3,34.6,0.7,fits,false,,,
@@ -3213,6 +3474,10 @@ qwen3-5-35b-a3b,minisforum-ms-s1-max-p495,Q8_0,32768,36.3,34.6,0.7,fits,false,,,
 qwen3-5-35b-a3b,minisforum-ms-s1-max-64gb,Q8_0,32768,36.3,34.6,0.7,fits,false,,,
 qwen3-5-35b-a3b,radeon-rx-9070,Q8_0,32768,36.3,34.6,0.7,needs-offload,false,,,
 qwen3-5-35b-a3b,radeon-rx-9060-xt-16gb,Q8_0,32768,36.3,34.6,0.7,needs-offload,false,,,
+qwen3-5-35b-a3b,dell-creator-edition-desktop,Q8_0,32768,36.3,34.6,0.7,fits,false,,,
+qwen3-5-35b-a3b,rtx-pro-5500-blackwell,Q8_0,32768,36.3,34.6,0.7,fits,false,,,
+qwen3-5-35b-a3b,rtx-pro-2000-blackwell,Q8_0,32768,36.3,34.6,0.7,needs-offload,false,,,
+qwen3-5-35b-a3b,radeon-ai-pro-r9600,Q8_0,32768,36.3,34.6,0.7,needs-offload,false,,,
 qwen3-5-35b-a3b,rtx-3060-12gb,Q8_0,32768,36.3,34.6,0.7,needs-offload,false,,,
 qwen3-5-35b-a3b,rtx-3080-10gb,Q8_0,32768,36.3,34.6,0.7,needs-offload,false,,,
 qwen3-5-35b-a3b,rtx-3090,Q8_0,32768,36.3,34.6,0.7,needs-offload,false,,,
@@ -3260,6 +3525,7 @@ qwen3-5-122b-a10b,hp-z2-mini-g1a,Q8_0,32768,122.6,120.7,0.9,does-not-fit,false,,
 qwen3-5-122b-a10b,corsair-ai-workstation-300,Q8_0,32768,122.6,120.7,0.9,does-not-fit,false,,,
 qwen3-5-122b-a10b,bosgame-m5,Q8_0,32768,122.6,120.7,0.9,tight,false,,,
 qwen3-5-122b-a10b,framework-desktop-395-128gb,Q8_0,32768,122.6,120.7,0.9,tight,false,,,
+qwen3-5-122b-a10b,framework-desktop-395-64gb,Q8_0,32768,122.6,120.7,0.9,does-not-fit,false,,,
 qwen3-5-122b-a10b,dell-pro-max-gb10,Q8_0,32768,122.6,120.7,0.9,tight,false,,,
 qwen3-5-122b-a10b,lenovo-thinkstation-pgx,Q8_0,32768,122.6,120.7,0.9,tight,false,,,
 qwen3-5-122b-a10b,msi-edgexpert,Q8_0,32768,122.6,120.7,0.9,tight,false,,,
@@ -3274,6 +3540,10 @@ qwen3-5-122b-a10b,minisforum-ms-s1-max-p495,Q8_0,32768,122.6,120.7,0.9,fits,fals
 qwen3-5-122b-a10b,minisforum-ms-s1-max-64gb,Q8_0,32768,122.6,120.7,0.9,does-not-fit,false,,,
 qwen3-5-122b-a10b,radeon-rx-9070,Q8_0,32768,122.6,120.7,0.9,needs-offload,false,,,
 qwen3-5-122b-a10b,radeon-rx-9060-xt-16gb,Q8_0,32768,122.6,120.7,0.9,needs-offload,false,,,
+qwen3-5-122b-a10b,dell-creator-edition-desktop,Q8_0,32768,122.6,120.7,0.9,tight,false,,,
+qwen3-5-122b-a10b,rtx-pro-5500-blackwell,Q8_0,32768,122.6,120.7,0.9,needs-offload,false,,,
+qwen3-5-122b-a10b,rtx-pro-2000-blackwell,Q8_0,32768,122.6,120.7,0.9,needs-offload,false,,,
+qwen3-5-122b-a10b,radeon-ai-pro-r9600,Q8_0,32768,122.6,120.7,0.9,needs-offload,false,,,
 qwen3-5-122b-a10b,rtx-3060-12gb,Q8_0,32768,122.6,120.7,0.9,needs-offload,false,,,
 qwen3-5-122b-a10b,rtx-3080-10gb,Q8_0,32768,122.6,120.7,0.9,needs-offload,false,,,
 qwen3-5-122b-a10b,rtx-3090,Q8_0,32768,122.6,120.7,0.9,needs-offload,false,,,
@@ -3321,6 +3591,7 @@ glm-4-6v-flash,hp-z2-mini-g1a,Q8_0,32768,11.2,8.9,1.3,fits,false,,,
 glm-4-6v-flash,corsair-ai-workstation-300,Q8_0,32768,11.2,8.9,1.3,fits,false,,,
 glm-4-6v-flash,bosgame-m5,Q8_0,32768,11.2,8.9,1.3,fits,false,,,
 glm-4-6v-flash,framework-desktop-395-128gb,Q8_0,32768,11.2,8.9,1.3,fits,false,,,
+glm-4-6v-flash,framework-desktop-395-64gb,Q8_0,32768,11.2,8.9,1.3,fits,false,,,
 glm-4-6v-flash,dell-pro-max-gb10,Q8_0,32768,11.2,8.9,1.3,fits,false,,,
 glm-4-6v-flash,lenovo-thinkstation-pgx,Q8_0,32768,11.2,8.9,1.3,fits,false,,,
 glm-4-6v-flash,msi-edgexpert,Q8_0,32768,11.2,8.9,1.3,fits,false,,,
@@ -3335,6 +3606,10 @@ glm-4-6v-flash,minisforum-ms-s1-max-p495,Q8_0,32768,11.2,8.9,1.3,fits,false,,,
 glm-4-6v-flash,minisforum-ms-s1-max-64gb,Q8_0,32768,11.2,8.9,1.3,fits,false,,,
 glm-4-6v-flash,radeon-rx-9070,Q8_0,32768,11.2,8.9,1.3,fits,false,,,
 glm-4-6v-flash,radeon-rx-9060-xt-16gb,Q8_0,32768,11.2,8.9,1.3,fits,false,,,
+glm-4-6v-flash,dell-creator-edition-desktop,Q8_0,32768,11.2,8.9,1.3,fits,false,,,
+glm-4-6v-flash,rtx-pro-5500-blackwell,Q8_0,32768,11.2,8.9,1.3,fits,false,,,
+glm-4-6v-flash,rtx-pro-2000-blackwell,Q8_0,32768,11.2,8.9,1.3,fits,false,,,
+glm-4-6v-flash,radeon-ai-pro-r9600,Q8_0,32768,11.2,8.9,1.3,fits,false,,,
 glm-4-6v-flash,rtx-3060-12gb,Q8_0,32768,11.2,8.9,1.3,tight,false,,,
 glm-4-6v-flash,rtx-3080-10gb,Q8_0,32768,11.2,8.9,1.3,needs-offload,false,,,
 glm-4-6v-flash,rtx-3090,Q8_0,32768,11.2,8.9,1.3,fits,false,,,
@@ -3382,6 +3657,7 @@ kimi-k2-7-code,hp-z2-mini-g1a,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
 kimi-k2-7-code,corsair-ai-workstation-300,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
 kimi-k2-7-code,bosgame-m5,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
 kimi-k2-7-code,framework-desktop-395-128gb,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
+kimi-k2-7-code,framework-desktop-395-64gb,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
 kimi-k2-7-code,dell-pro-max-gb10,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
 kimi-k2-7-code,lenovo-thinkstation-pgx,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
 kimi-k2-7-code,msi-edgexpert,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
@@ -3396,6 +3672,10 @@ kimi-k2-7-code,minisforum-ms-s1-max-p495,Q8_0,32768,992.7,989.5,2.1,does-not-fit
 kimi-k2-7-code,minisforum-ms-s1-max-64gb,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
 kimi-k2-7-code,radeon-rx-9070,Q8_0,32768,992.7,989.5,2.1,needs-offload,false,,,
 kimi-k2-7-code,radeon-rx-9060-xt-16gb,Q8_0,32768,992.7,989.5,2.1,needs-offload,false,,,
+kimi-k2-7-code,dell-creator-edition-desktop,Q8_0,32768,992.7,989.5,2.1,does-not-fit,false,,,
+kimi-k2-7-code,rtx-pro-5500-blackwell,Q8_0,32768,992.7,989.5,2.1,needs-offload,false,,,
+kimi-k2-7-code,rtx-pro-2000-blackwell,Q8_0,32768,992.7,989.5,2.1,needs-offload,false,,,
+kimi-k2-7-code,radeon-ai-pro-r9600,Q8_0,32768,992.7,989.5,2.1,needs-offload,false,,,
 kimi-k2-7-code,rtx-3060-12gb,Q8_0,32768,992.7,989.5,2.1,needs-offload,false,,,
 kimi-k2-7-code,rtx-3080-10gb,Q8_0,32768,992.7,989.5,2.1,needs-offload,false,,,
 kimi-k2-7-code,rtx-3090,Q8_0,32768,992.7,989.5,2.1,needs-offload,false,,,

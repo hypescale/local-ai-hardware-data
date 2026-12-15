@@ -4,8 +4,16 @@ on:
     - cron: '47 7 * * *'
   workflow_dispatch:
     inputs:
-      retry_mirrors:
-        description: Republish the current snapshot to configured mirrors even when unchanged
+      retry_huggingface:
+        description: Sync the current Hugging Face dataset card and CSV files
+        type: boolean
+        default: false
+      retry_kaggle:
+        description: Create another Kaggle dataset version for the current snapshot
+        type: boolean
+        default: false
+      retry_notebook:
+        description: Rerun the public Kaggle notebook without creating a dataset version
         type: boolean
         default: false
 
@@ -14,11 +22,13 @@ concurrency:
   cancel-in-progress: false
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   release:
     if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 20
     outputs:
@@ -72,20 +82,48 @@ jobs:
               dist/local-llm-hardware.zip dist/kaggle.zip dist/huggingface.zip analysis.ipynb
             echo "released=true" >> "$GITHUB_OUTPUT"
           fi
+
+  kaggle:
+    needs: release
+    if: github.ref == 'refs/heads/main' && vars.KAGGLE_DATASET_ID != '' && (needs.release.outputs.released == 'true' || inputs.retry_kaggle || inputs.retry_notebook)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      KAGGLE_DATASET_ID: ${{ vars.KAGGLE_DATASET_ID }}
+      KAGGLE_NOTEBOOK_ID: ${{ vars.KAGGLE_NOTEBOOK_ID }}
+      VERSION: ${{ needs.release.outputs.version }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ needs.release.outputs.revision }}
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.12'
+      - name: Check the release and the publishing destinations
+        run: |
+          set -euo pipefail
+          test "$KAGGLE_DATASET_ID" = "martinkogut/local-llm-hardware-compatibility-and-vram"
+          test -z "$KAGGLE_NOTEBOOK_ID" || test "$KAGGLE_NOTEBOOK_ID" = "martinkogut/how-much-vram-do-local-llms-need"
+          test "$(jq -r .version metadata.json)" = "$VERSION"
+          python release.py package
       - name: Install the Kaggle client
-        if: env.KAGGLE_DATASET_ID != '' && (steps.publish.outputs.released == 'true' || inputs.retry_mirrors)
         run: python -m pip install kaggle==2.2.5
       - name: Sync the existing Kaggle dataset and optional notebook
-        if: env.KAGGLE_DATASET_ID != '' && (steps.publish.outputs.released == 'true' || inputs.retry_mirrors)
         env:
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
-          VERSION: ${{ steps.source.outputs.version }}
+          UPLOAD_DATA: ${{ needs.release.outputs.released == 'true' || inputs.retry_kaggle }}
         run: |
           set -euo pipefail
           test -n "$KAGGLE_API_TOKEN"
-          kaggle datasets version -p dist/kaggle -m "BuyAIHardware $VERSION" --keep-tabular
+          if [ "$UPLOAD_DATA" = true ]; then
+            kaggle datasets version -p dist/kaggle -m "BuyAIHardware $VERSION" --keep-tabular
+          else
+            test -n "$KAGGLE_NOTEBOOK_ID"
+          fi
           for i in {1..30}; do
             if kaggle datasets status "$KAGGLE_DATASET_ID" | grep -iqw ready; then
+              python release.py verify-kaggle
               if [ -n "$KAGGLE_NOTEBOOK_ID" ]; then kaggle kernels push -p dist/notebook; fi
               exit 0
             fi
@@ -96,7 +134,7 @@ jobs:
 
   huggingface:
     needs: release
-    if: github.ref == 'refs/heads/main' && vars.HF_REPO_ID != '' && (needs.release.outputs.released == 'true' || inputs.retry_mirrors)
+    if: github.ref == 'refs/heads/main' && vars.HF_REPO_ID == 'hypescale/local-llm-hardware' && (needs.release.outputs.released == 'true' || inputs.retry_huggingface)
     permissions:
       contents: read
       id-token: write
@@ -132,3 +170,5 @@ jobs:
         run: |
           hf upload "$HF_REPO_ID" dist/huggingface . --repo-type dataset \
             --commit-message "Sync BuyAIHardware release $VERSION"
+      - name: Verify the public files without credentials
+        run: python release.py verify-hub

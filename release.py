@@ -1,14 +1,15 @@
 """Validate and package the public BuyAIHardware release. Run from the repository root."""
 import csv
 from hashlib import sha256
-from io import StringIO
+from io import BytesIO, StringIO
 import json
 import os
 from pathlib import Path
 import re
 import sys
+import time
 from urllib.request import Request, urlopen
-from zipfile import ZipFile, ZIP_DEFLATED
+from zipfile import BadZipFile, ZipFile, ZIP_DEFLATED
 
 SITE = 'https://buyaihardware.com'
 CSV = {'fit.csv': 'fitRows', 'hardware.csv': 'hardware', 'models.csv': 'models', 'vram-fit.csv': 'vramRows'}
@@ -76,6 +77,45 @@ def fetch(path):
         return body
 
 
+def public_file(url):
+    request = Request(url, headers={'User-Agent': 'BuyAIHardware-Data/1.0', 'Cache-Control': 'no-cache'})
+    with urlopen(request, timeout=30) as response:
+        body = response.read(32 * 1024 * 1024)
+        require(response.status == 200 and len(body) < 32 * 1024 * 1024, 'Invalid mirror response')
+        return body
+
+
+def verify_kaggle():
+    dataset = os.environ['KAGGLE_DATASET_ID']
+    raw = public_file('https://www.kaggle.com/api/v1/datasets/download/' + dataset)
+    with ZipFile(BytesIO(raw)) as archive:
+        require(sorted(archive.namelist()) == sorted(CSV), 'Unexpected Kaggle files')
+        for name in CSV:
+            local = Path(name).read_bytes()
+            require(archive.getinfo(name).file_size == len(local) and archive.read(name) == local,
+                    'Kaggle mismatch for ' + name)
+
+
+def verify_hub():
+    base = 'https://huggingface.co/datasets/' + os.environ['HF_REPO_ID'] + '/resolve/main/'
+    for name in [*CSV, 'README.md', 'LICENSE']:
+        require(public_file(base + name) == (OUT / 'huggingface' / name).read_bytes(),
+                'Hugging Face mismatch for ' + name)
+
+
+def verify_public(check):
+    for attempt in range(5):
+        try:
+            check()
+            print('Public mirror verified against the packaged files.')
+            return
+        except (BadZipFile, OSError, ValueError):
+            if attempt == 4:
+                raise
+            print('Awaiting public files, retrying in 15 seconds.')
+            time.sleep(15)
+
+
 def refresh():
     revision = fetch('/version.txt').decode().strip()
     incoming = {name: fetch('/data/' + name) for name in FILES}
@@ -83,7 +123,7 @@ def refresh():
     require(m['commit'] == revision == fetch('/version.txt').decode().strip(), 'Deployment changed during download')
     previous = json.loads(Path('metadata.json').read_text())
     changed = previous.get('version') != m['version']
-    if changed or any(
+    if changed or any(previous.get(k) != m.get(k) for k in ('creator', 'archive', 'doi', 'mirrors')) or any(
         Path(n).read_bytes() != incoming[n] for n in FILES if n != 'metadata.json'
     ):
         for name, body in incoming.items():
@@ -166,6 +206,8 @@ Use the hardware and models configurations for source links and vram-fit to comp
                 z.writestr(name, body)
     notes = f"""**{m['models']} models · {m['hardware']} devices · {m['fitRows']:,} fit estimates · {m['vramRows']} tier comparisons**
 
+By [Martin Kogut]({SITE}/about/martin-kogut) · [Zenodo archive](https://doi.org/10.5281/zenodo.25241336)
+
 Download **local-llm-hardware.zip** for all tables, checksums and the offline notebook. The Kaggle and Hugging Face archives contain the same four CSVs packaged for import.
 
 [Dataset and attribution]({SITE}/datasets) · [Methodology]({SITE}/methodology) · [Calculator]({SITE}/tools/vram-calculator) · [CC BY 4.0]({LICENSE})
@@ -177,4 +219,6 @@ Memory and speed are estimates. Compare Q4_K_M at a fixed context and exclude ro
 
 
 if __name__ == '__main__':
-    {'refresh': refresh, 'package': package}[sys.argv[1]]()
+    {'refresh': refresh, 'package': package,
+     'verify-hub': lambda: verify_public(verify_hub),
+     'verify-kaggle': lambda: verify_public(verify_kaggle)}[sys.argv[1]]()

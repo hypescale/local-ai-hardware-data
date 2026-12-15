@@ -2,7 +2,9 @@
 
 Compare 28 local language models across 66 GPUs and computers. Download 3,696 fit estimates, speed ranges where available and VRAM comparisons at 8K, 32K and 128K.
 
-[BuyAIHardware](https://buyaihardware.com/datasets) · data version `3e83b00943367dc6` · [Python notebook](https://github.com/hypescale/local-ai-hardware-data/blob/main/analysis.ipynb)
+By [Martin Kogut](https://buyaihardware.com/about/martin-kogut) · [BuyAIHardware](https://buyaihardware.com/datasets) · version `3e83b00943367dc6`
+
+[Python notebook](https://github.com/hypescale/local-ai-hardware-data/blob/main/analysis.ipynb) · [Zenodo archive](https://doi.org/10.5281/zenodo.25241336) · [Hugging Face](https://huggingface.co/datasets/hypescale/local-llm-hardware) · [Kaggle](https://www.kaggle.com/datasets/martinkogut/local-llm-hardware-compatibility-and-vram)
 
 ## Choose a file
 
@@ -25,6 +27,8 @@ Use the bundled files for the exact snapshot. The links above point to the lates
 
 ## Attribution and corrections
 
-Cite “BuyAIHardware, Local LLM Hardware Compatibility & VRAM Requirements, version 3e83b00943367dc6, https://buyaihardware.com/datasets”. The compilation and estimates are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the source and indicate changes. The model license field applies to each model separately. This release excludes model weights, reviewer measurements, images and affiliate links.
+Martin Kogut. *Local LLM Hardware Compatibility & VRAM Requirements*. Version `3e83b00943367dc6`. Zenodo. [https://doi.org/10.5281/zenodo.25241337](https://doi.org/10.5281/zenodo.25241337)
+
+The compilation and estimates are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit Martin Kogut and BuyAIHardware, link to the license and indicate changes. The model license field applies to each model separately. This release excludes model weights, reviewer measurements, images and affiliate links.
 
 [Report a correction](https://github.com/hypescale/local-ai-hardware-data/issues) with the row identifier and a source link.

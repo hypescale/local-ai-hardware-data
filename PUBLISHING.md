@@ -20,7 +20,7 @@ python release.py package
 
 - **Hugging Face** · Extract `huggingface.zip` at the root of a dedicated dataset repository. The README configures four separate tables and a loading example. Verify the default fit viewer, each remaining configuration and the CC BY 4.0 badge.
 - **Kaggle** · Create a dataset named “Local LLM Hardware Compatibility and VRAM” with the four CSVs in `kaggle.zip`. Use `dist/kaggle-description.md` and CC BY 4.0. Import `analysis.ipynb` as a notebook, attach the published dataset and run all cells without internet. Check both charts and the default GPU memory filter.
-- **Zenodo** · Select the public dataset repository in Zenodo’s GitHub integration to archive future GitHub releases. The repository includes `.zenodo.json` with the dataset type, attribution and license. If enabling after a release, check whether it has been archived before starting a separate deposit. Use one version history and verify the resulting DOI. Never list an unissued DOI.
+- **Zenodo** · Use the [existing archive](https://doi.org/10.5281/zenodo.25241336) and its New version action for subsequent snapshots. Martin Kogut is the creator and BuyAIHardware is the source. The [first version](https://doi.org/10.5281/zenodo.25241337) covers only `3e83b00943367dc6`. After checking a new version's public downloads, add its DOI to the website's `archivedVersions` map. Avoid starting a second version history through a new deposit or GitHub integration.
 
 ## Optional automatic mirrors
 
@@ -28,12 +28,14 @@ Configure these Actions variables only for dedicated publisher-owned destination
 
 | Service | Repository variables | Authorization |
 | --- | --- | --- |
-| Hugging Face | HF_REPO_ID as owner/dataset | [Trusted Publisher](https://huggingface.co/docs/hub/en/trusted-publishers) for the dataset |
-| Kaggle | KAGGLE_DATASET_ID as owner/dataset and optionally KAGGLE_NOTEBOOK_ID as owner/notebook | KAGGLE_API_TOKEN |
+| Hugging Face | `HF_REPO_ID=hypescale/local-llm-hardware` | [Trusted Publisher](https://huggingface.co/docs/hub/en/trusted-publishers) for the dataset |
+| Kaggle | `KAGGLE_DATASET_ID=martinkogut/local-llm-hardware-compatibility-and-vram` and optionally `KAGGLE_NOTEBOOK_ID=martinkogut/how-much-vram-do-local-llms-need` | Repository secret `KAGGLE_API_TOKEN` |
 
 For Hugging Face, use the dataset's Settings → Trusted Publishers. Restrict GitHub Actions to repository `hypescale/local-ai-hardware-data`, branch `main` and workflow `refresh.yml`. Enable the repository variable only after approving that specific publisher. The separate upload job has read access to GitHub contents and requests a short-lived credential scoped to that dataset. It uses the exact verified commit, including any data changes the release job just pushed.
 
-The workflow updates existing destinations after a new GitHub release. Each target must be initialized and reviewed before enabling it. An unset dataset ID skips that service. The Kaggle notebook is public when enabled. The manual retry option resends to all configured services and can create another Kaggle version. Check the destination first. The default manual run keeps already released snapshots unchanged.
+After a new release, the two mirrors run independently from the verified revision. An unset dataset ID skips that service. Both jobs compare public downloads against the local package. Only enable the Kaggle notebook ID for a notebook intended to be public.
+
+The default manual run keeps already released snapshots unchanged. Use `retry_huggingface` to sync the card after editorial changes. Use `retry_notebook` to run the public notebook against a verified Kaggle dataset without uploading another version. Use `retry_kaggle` only when a new dataset version is needed. It also runs the notebook if configured.
 
 ## Release verification
 

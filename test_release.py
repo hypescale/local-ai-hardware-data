@@ -1,4 +1,5 @@
 import json
+from io import BytesIO
 from hashlib import sha256
 from pathlib import Path
 import tempfile
@@ -56,4 +57,39 @@ class ReleaseTests(unittest.TestCase):
             spec = json.loads((Path(temp) / 'notebook/kernel-metadata.json').read_text())
             self.assertEqual(spec['dataset_sources'], [ids['KAGGLE_DATASET_ID']])
             self.assertFalse(spec['enable_internet'])
-            self.assertEqual(json.loads(Path('.zenodo.json').read_text())['upload_type'], 'dataset')
+            zenodo = json.loads(Path('.zenodo.json').read_text())
+            self.assertEqual(zenodo['upload_type'], 'dataset')
+            self.assertEqual(zenodo['creators'], [{'name': 'Kogut, Martin'}])
+            self.assertIn('Martin Kogut', (Path(temp) / 'release.md').read_text())
+            self.assertIn('Martin Kogut', (Path(temp) / 'notebook/analysis.ipynb').read_text())
+
+    def test_verify_public_files_and_reject_stale_versions(self):
+        ids = dict(KAGGLE_DATASET_ID='example/hardware-data', HF_REPO_ID='example/llm')
+        with tempfile.TemporaryDirectory() as temp, patch.object(release, 'OUT', Path(temp)), patch.dict(release.os.environ, ids):
+            release.package()
+            with patch.object(release, 'public_file', return_value=(Path(temp) / 'kaggle.zip').read_bytes()):
+                release.verify_kaggle()
+            old = BytesIO()
+            with ZipFile(old, 'w') as archive:
+                for name in release.CSV:
+                    archive.writestr(name, b'old' if name == 'models.csv' else self.files[name])
+            with patch.object(release, 'public_file', return_value=old.getvalue()):
+                with self.assertRaisesRegex(ValueError, 'Kaggle mismatch for models.csv'):
+                    release.verify_kaggle()
+            def read(url):
+                return (Path(temp) / 'huggingface' / url.split('/')[-1]).read_bytes()
+            with patch.object(release, 'public_file', side_effect=read):
+                release.verify_hub()
+            with patch.object(release, 'public_file', return_value=b'old'):
+                with self.assertRaisesRegex(ValueError, 'Hugging Face mismatch'):
+                    release.verify_hub()
+
+    def test_eventual_visibility_and_bounded_retries(self):
+        with patch.object(release.time, 'sleep') as sleep:
+            check = unittest.mock.Mock(side_effect=[ValueError('not ready'), None])
+            release.verify_public(check)
+            sleep.assert_called_once_with(15)
+            check = unittest.mock.Mock(side_effect=OSError('unavailable'))
+            with self.assertRaises(OSError):
+                release.verify_public(check)
+            self.assertEqual(check.call_count, 5)

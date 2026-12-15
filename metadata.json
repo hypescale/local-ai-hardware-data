@@ -1,11 +1,21 @@
 {
   "name": "Local LLM Hardware Compatibility & VRAM Requirements",
   "version": "3e83b00943367dc6",
-  "commit": "5cf67b2a79d81bdf70cbf077c47253a256b24f6c",
+  "commit": "cd3ce0f76a855c6330552e117f9b6bcd15424465",
   "generated": "2026-12-15",
   "updated": "2026-12-15",
   "url": "https://buyaihardware.com/datasets",
   "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "name": "Martin Kogut",
+    "url": "https://buyaihardware.com/about/martin-kogut"
+  },
+  "archive": "https://doi.org/10.5281/zenodo.25241336",
+  "doi": "https://doi.org/10.5281/zenodo.25241337",
+  "mirrors": {
+    "Hugging Face": "https://huggingface.co/datasets/hypescale/local-llm-hardware",
+    "Kaggle": "https://www.kaggle.com/datasets/martinkogut/local-llm-hardware-compatibility-and-vram"
+  },
   "hardware": 66,
   "models": 28,
   "fitRows": 3696,

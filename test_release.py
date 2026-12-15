@@ -4,7 +4,7 @@ from hashlib import sha256
 from pathlib import Path
 import tempfile
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock, call, patch
 from zipfile import ZipFile
 
 import release
@@ -83,6 +83,34 @@ class ReleaseTests(unittest.TestCase):
             with patch.object(release, 'public_file', return_value=b'old'):
                 with self.assertRaisesRegex(ValueError, 'Hugging Face mismatch'):
                     release.verify_hub()
+
+    def test_only_accept_completion_of_the_submitted_notebook_version(self):
+        ids = dict(KAGGLE_DATASET_ID='example/hardware-data', KAGGLE_NOTEBOOK_ID='example/vram-usage')
+        api = Mock()
+        api.kernels_push.return_value = Mock(error='', invalid_dataset_sources=[], version_number=7)
+        def session(name):
+            run = Mock()
+            run.status.name = name
+            return run
+        with tempfile.TemporaryDirectory() as temp, patch.object(release, 'OUT', Path(temp)), \
+                patch.dict(release.os.environ, ids), patch.dict('sys.modules', kaggle=Mock(api=api)), \
+                patch.object(release.time, 'sleep') as sleep:
+            release.package()
+            api.kernels_status.side_effect = [session('QUEUED'), session('RUNNING'), session('COMPLETE')]
+            release.run_notebook()
+            api.kernels_push.assert_called_once_with(str(Path(temp) / 'notebook'))
+            self.assertEqual(api.kernels_status.call_args_list, [call('example/vram-usage/7')] * 3)
+            self.assertEqual(sleep.call_count, 2)
+            api.kernels_status.side_effect = [session('ERROR')]
+            with self.assertRaisesRegex(ValueError, 'Notebook ERROR'):
+                release.run_notebook()
+            api.kernels_push.return_value.invalid_dataset_sources = ['example/hardware-data']
+            with self.assertRaisesRegex(ValueError, 'rejected'):
+                release.run_notebook()
+            with patch.dict(release.os.environ, KAGGLE_NOTEBOOK_ID='example/another'):
+                with self.assertRaisesRegex(ValueError, 'Wrong notebook'):
+                    release.run_notebook()
+            self.assertEqual(api.kernels_push.call_count, 3)
 
     def test_eventual_visibility_and_bounded_retries(self):
         with patch.object(release.time, 'sleep') as sleep:

@@ -96,6 +96,29 @@ def verify_kaggle():
                     'Kaggle mismatch for ' + name)
 
 
+def run_notebook():
+    from kaggle import api
+    folder = OUT / 'notebook'
+    spec = json.loads((folder / 'kernel-metadata.json').read_text())
+    require(spec['id'] == os.environ['KAGGLE_NOTEBOOK_ID'] and
+            spec['dataset_sources'] == [os.environ['KAGGLE_DATASET_ID']], 'Wrong notebook or data source')
+    result = api.kernels_push(str(folder))
+    require(not result.error and not result.invalid_dataset_sources and result.version_number,
+            f'Kaggle rejected the notebook or its data source: {result.error}')
+    # The latest successful version could still be the previous one.
+    version = f"{spec['id']}/{result.version_number}"
+    for attempt in range(41):
+        if attempt:
+            time.sleep(15)
+        run = api.kernels_status(version)
+        status = run.status.name
+        print(version, status)
+        if status == 'COMPLETE':
+            return
+        require(status in ('NEW_SCRIPT', 'QUEUED', 'RUNNING'), f'Notebook {status}: {run.failure_message}')
+    raise TimeoutError(f'Kaggle notebook still pending: {version}')
+
+
 def verify_hub():
     base = 'https://huggingface.co/datasets/' + os.environ['HF_REPO_ID'] + '/resolve/main/'
     for name in [*CSV, 'README.md', 'LICENSE']:
@@ -103,14 +126,14 @@ def verify_hub():
                 'Hugging Face mismatch for ' + name)
 
 
-def verify_public(check):
-    for attempt in range(5):
+def verify_public(check, attempts=5):
+    for attempt in range(attempts):
         try:
             check()
             print('Public mirror verified against the packaged files.')
             return
         except (BadZipFile, OSError, ValueError):
-            if attempt == 4:
+            if attempt == attempts - 1:
                 raise
             print('Awaiting public files, retrying in 15 seconds.')
             time.sleep(15)
@@ -221,4 +244,5 @@ Memory and speed are estimates. Compare Q4_K_M at a fixed context and exclude ro
 if __name__ == '__main__':
     {'refresh': refresh, 'package': package,
      'verify-hub': lambda: verify_public(verify_hub),
-     'verify-kaggle': lambda: verify_public(verify_kaggle)}[sys.argv[1]]()
+     'run-notebook': run_notebook,
+     'verify-kaggle': lambda: verify_public(verify_kaggle, attempts=13)}[sys.argv[1]]()

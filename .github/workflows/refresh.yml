@@ -107,30 +107,30 @@ jobs:
           test -z "$KAGGLE_NOTEBOOK_ID" || test "$KAGGLE_NOTEBOOK_ID" = "martinkogut/how-much-vram-do-local-llms-need"
           test "$(jq -r .version metadata.json)" = "$VERSION"
           python release.py package
-      - name: Install the Kaggle client
-        run: python -m pip install kaggle==2.2.5
-      - name: Sync the existing Kaggle dataset and optional notebook
+      - name: Install and test the Kaggle client
+        run: |
+          # Kaggle 2.2.5 imports six even when no dependency installs it.
+          python -m pip install kaggle==2.2.5 six==1.17.0
+          kaggle --version
+      - name: Upload the new dataset version
+        if: needs.release.outputs.released == 'true' || inputs.retry_kaggle
         env:
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
-          UPLOAD_DATA: ${{ needs.release.outputs.released == 'true' || inputs.retry_kaggle }}
         run: |
           set -euo pipefail
           test -n "$KAGGLE_API_TOKEN"
-          if [ "$UPLOAD_DATA" = true ]; then
-            kaggle datasets version -p dist/kaggle -m "BuyAIHardware $VERSION" --keep-tabular
-          else
-            test -n "$KAGGLE_NOTEBOOK_ID"
-          fi
-          for i in {1..30}; do
-            if kaggle datasets status "$KAGGLE_DATASET_ID" | grep -iqw ready; then
-              python release.py verify-kaggle
-              if [ -n "$KAGGLE_NOTEBOOK_ID" ]; then kaggle kernels push -p dist/notebook; fi
-              exit 0
-            fi
-            sleep 15
-          done
-          echo "Kaggle did not finish processing in time."
-          exit 1
+          kaggle datasets version -p dist/kaggle -m "BuyAIHardware $VERSION" --keep-tabular
+      - name: Verify the four public CSV files without credentials
+        run: python release.py verify-kaggle
+      - name: Run and verify the public Kaggle notebook
+        if: vars.KAGGLE_NOTEBOOK_ID != '' || inputs.retry_notebook
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+        run: |
+          set -euo pipefail
+          test -n "$KAGGLE_API_TOKEN"
+          test -n "$KAGGLE_NOTEBOOK_ID"
+          python -u release.py run-notebook
 
   huggingface:
     needs: release

@@ -37,6 +37,8 @@ After a new release, the two mirrors run independently from the verified revisio
 
 The default manual run keeps already released snapshots unchanged. Use `retry_huggingface` to sync the card after editorial changes. Use `retry_notebook` to run the public notebook against a verified Kaggle dataset without uploading another version. Use `retry_kaggle` only when a new dataset version is needed. It also runs the notebook if configured.
 
+The Kaggle job checks that its client starts, compares the four anonymous CSV downloads with the release, then waits for the submitted notebook version to reach `COMPLETE`. If a run times out after submission, check that specific version on Kaggle before starting another run.
+
 ## Release verification
 
 Compare the four CSV checksums with the matching metadata file and confirm the notebook runs with those files. Check the live [source page](https://buyaihardware.com/datasets), [calculator](https://buyaihardware.com/tools/vram-calculator) and [methodology](https://buyaihardware.com/methodology). Use the release URL and version when citing a particular analysis.

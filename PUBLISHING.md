@@ -26,10 +26,12 @@ python release.py package
 
 Configure these Actions variables only for dedicated publisher-owned destinations. Keep tokens in Actions secrets. No destination is inferred from a personal login.
 
-| Service | Repository variables | Secret |
+| Service | Repository variables | Authorization |
 | --- | --- | --- |
-| Hugging Face | HF_REPO_ID as owner/dataset | HF_TOKEN scoped to the dataset |
+| Hugging Face | HF_REPO_ID as owner/dataset | [Trusted Publisher](https://huggingface.co/docs/hub/en/trusted-publishers) for the dataset |
 | Kaggle | KAGGLE_DATASET_ID as owner/dataset and optionally KAGGLE_NOTEBOOK_ID as owner/notebook | KAGGLE_API_TOKEN |
+
+For Hugging Face, use the dataset's Settings → Trusted Publishers. Restrict GitHub Actions to repository `hypescale/local-ai-hardware-data`, branch `main` and workflow `refresh.yml`. Enable the repository variable only after approving that specific publisher. The separate upload job has read access to GitHub contents and requests a short-lived credential scoped to that dataset. It uses the exact verified commit, including any data changes the release job just pushed.
 
 The workflow updates existing destinations after a new GitHub release. Each target must be initialized and reviewed before enabling it. An unset dataset ID skips that service. The Kaggle notebook is public when enabled. The manual retry option resends to all configured services and can create another Kaggle version. Check the destination first. The default manual run keeps already released snapshots unchanged.
 

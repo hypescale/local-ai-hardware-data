@@ -1,39 +1,30 @@
-# Local AI hardware data
+# Local LLM Hardware Compatibility & VRAM Requirements
 
-Open data on hardware for running large language models locally: GPU and unified-memory specifications with sources,
-model architecture facts, and computed estimates of memory needed, fit and decode speed.
+Compare 28 local language models across 66 GPUs and computers. Download 3,696 fit estimates, speed ranges where available and VRAM comparisons at 8K, 32K and 128K.
 
-Compiled by [BuyAIHardware](https://buyaihardware.com). Generated 2026-12-14 from commit `471f951`.
-66 devices, 28 models, 3696 fit rows.
+[BuyAIHardware](https://buyaihardware.com/datasets) · data version `3e83b00943367dc6` · [Python notebook](https://github.com/hypescale/local-ai-hardware-data/blob/main/analysis.ipynb)
 
-## Files
+## Choose a file
 
-| File | Contents |
-|---|---|
-| `hardware.csv` / `.json` | Memory, GPU-usable memory, memory bandwidth and launch list price. Every value carries its source URL and check date. `generation` is `previous` for cards and Macs that are no longer sold new. |
-| `models.csv` / `.json` | Parameters (total and active), attention type, maximum context, license, release date, config source. |
-| `fit.csv` | One row per model × device × setting (Q4_K_M at 8,192 tokens; Q8_0 at 32,768 tokens): memory needed, fit status, and the estimated single-user decode speed range. |
-| `vram-fit.csv` | Reproduce the [VRAM comparison](https://buyaihardware.com/vram) at 8K, 32K and 128K with Q4_K_M and one user. Unsupported contexts are omitted. |
-| `metadata.json` | Generation date, commit and counts. |
+| Table | Rows | Contents |
+| --- | ---: | --- |
+| [fit.csv](https://buyaihardware.com/data/fit.csv) | 3696 | Model, device, quantization, context, memory breakdown, fit and estimated single-user decode speed where available. |
+| [hardware.csv](https://buyaihardware.com/data/hardware.csv) | 66 | GPU and computer specifications, memory limits, bandwidth, manufacturer list prices in USD and sources. |
+| [models.csv](https://buyaihardware.com/data/models.csv) | 28 | Total and active parameters, attention type, maximum context, model license and configuration source. |
+| [vram-fit.csv](https://buyaihardware.com/data/vram-fit.csv) | 80 | [16, 24 and 32 GB comparisons](https://buyaihardware.com/vram) at three context lengths with Q4_K_M weights. Unsupported contexts are omitted. |
 
-## Method
+Use the bundled files for the exact snapshot. The links above point to the latest data. Join `fit.hardware` to `hardware.id` and both `fit.model` and `vram-fit.model_slug` to `models.slug`. The [GitHub repository](https://github.com/hypescale/local-ai-hardware-data) also has JSON versions of hardware and models, and metadata with SHA-256 checksums.
 
-- **Memory needed** = weights + KV cache + 1 GiB runtime overhead. KV cache is computed per attention type (GQA,
-  sliding window, MLA, linear attention, Mamba state). Formulas: https://buyaihardware.com/methodology
-- In `fit.csv`, a model whose maximum context is below a setting is exported at its own maximum (see `context_tokens`).
-- **Status** is `fits`, `tight`, `needs-offload` or `does-not-fit` against GPU-usable memory.
-  `needs_os_setting` marks unified-memory machines that fit only after raising the OS default GPU memory limit.
-- **Speed** is a bandwidth estimate, not a measurement: bandwidth ÷ bytes read per token gives a ceiling, and measured
-  single-user decode reaches 50–80 % of it for dense models and
-  15–35 % for mixture-of-experts models. The bands are calibrated
-  against published reviewer measurements (https://buyaihardware.com/methodology). No range is given above 8,192
-  tokens of context, when offload is needed, or when the manufacturer publishes no bandwidth.
-- List prices are manufacturer launch prices (MSRP), not current street prices.
+## Reading the estimates
 
-## License
+- `fit.csv` pairs Q4_K_M with 8,192 tokens and Q8_0 with 32,768 tokens. The context is capped at the model maximum. Use `vram-fit.csv` to isolate the effect of context length.
+- Each estimate assumes one user, F16 KV cache, weights and 1 GiB runtime overhead. GB memory columns use 2³⁰ bytes and are rounded. Status uses unrounded values. See the [formulas and limitations](https://buyaihardware.com/methodology) or try the [VRAM calculator](https://buyaihardware.com/tools/vram-calculator).
+- Count `fits` and `tight` for full residency. Tight means less than 10% spare memory or a required OS change. For factory settings also require `needs_os_setting=false`. On affected Macs compare `default_gpu_memory_gb` with `gpu_usable_memory_gb`. The other outcomes are `needs-offload` and `does-not-fit`.
+- Speed is a bandwidth estimate. The ranges use 50–80% of the theoretical ceiling for dense models and 15–35% for mixture-of-experts models. Blank speed values indicate unavailable estimates, including contexts above 8,192 tokens, missing bandwidth or offload.
+- Blank cells indicate missing or inapplicable values. Only prices marked `launch` identify launch prices. Manufacturer list prices come from different dates and exclude resale and live retail offers.
 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Attribution: “BuyAIHardware (https://buyaihardware.com)”, with a link where
-the medium allows. Manufacturer and Hugging Face sources stay with their owners; we compiled the facts and computed the
-estimates.
+## Attribution and corrections
 
-Corrections are welcome as issues, with a source link.
+Cite “BuyAIHardware, Local LLM Hardware Compatibility & VRAM Requirements, version 3e83b00943367dc6, https://buyaihardware.com/datasets”. The compilation and estimates are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the source and indicate changes. The model license field applies to each model separately. This release excludes model weights, reviewer measurements, images and affiliate links.
+
+[Report a correction](https://github.com/hypescale/local-ai-hardware-data/issues) with the row identifier and a source link.

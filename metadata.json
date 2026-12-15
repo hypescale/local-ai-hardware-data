@@ -1,9 +1,15 @@
 {
-  "generated": "2026-12-14",
-  "commit": "471f951",
+  "name": "Local LLM Hardware Compatibility & VRAM Requirements",
+  "version": "3e83b00943367dc6",
+  "commit": "ec2768dcda9870453ec2775e4cd1635c9724b812",
+  "generated": "2026-12-15",
+  "updated": "2026-12-15",
+  "url": "https://buyaihardware.com/datasets",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
   "hardware": 66,
   "models": 28,
   "fitRows": 3696,
+  "vramRows": 80,
   "settings": [
     {
       "quant": "q4_k_m",
@@ -13,5 +19,13 @@
       "quant": "q8_0",
       "context": 32768
     }
-  ]
+  ],
+  "sha256": {
+    "hardware.csv": "c50d33d081fbcd3b564a4a97d5a437429cbe524e31f07955a25a4bfd81232d93",
+    "hardware.json": "b03ea96126688ba94958f3851991d3ef0e004a41d2a5811877177724d1a3553f",
+    "models.csv": "fc12c73b5c97e1eb58b9754a90b8bedb02464c3480d42f091188947531c67bbb",
+    "models.json": "c7f0b04d3fae94b737c1b0ba355fc10c08d19b836c6f98d15cdcf77b5bfe77ff",
+    "fit.csv": "f565eedb30487367dac0495b1646e13b9b574f420678134767589774c0ed835f",
+    "vram-fit.csv": "47fe8f6e61e0f969fb967e97f06ae4b509ed6d51785c2238d19341cd4348e799"
+  }
 }

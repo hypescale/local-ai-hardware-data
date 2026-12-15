@@ -1,0 +1,18 @@
+{
+  "title": "Local LLM Hardware Compatibility & VRAM Requirements",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "BuyAIHardware"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "description": "<p>Hardware specifications, language model architectures and single-user estimates of GPU memory requirements and decode speed. The dataset includes a controlled comparison of 16, 24 and 32 GB at three context lengths with Q4_K_M weights, source links, a reproducible Python notebook and checksums.</p><p><a href=\"https://buyaihardware.com/datasets\">BuyAIHardware dataset</a> · <a href=\"https://buyaihardware.com/methodology\">Methodology</a> · <a href=\"https://buyaihardware.com/tools/vram-calculator\">VRAM calculator</a></p>",
+  "keywords": [
+    "large language models",
+    "VRAM",
+    "local inference",
+    "GPUs",
+    "quantization"
+  ]
+}

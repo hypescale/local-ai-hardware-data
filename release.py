@@ -7,7 +7,7 @@ import os
 from pathlib import Path
 import re
 import sys
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 from zipfile import ZipFile, ZIP_DEFLATED
 
 SITE = 'https://buyaihardware.com'
@@ -65,7 +65,11 @@ def validate(files):
 
 
 def fetch(path):
-    with urlopen(SITE + path, timeout=30) as res:
+    request = Request(SITE + path, headers={
+        'User-Agent': 'BuyAIHardware-Data/1.0 (+https://github.com/hypescale/local-ai-hardware-data)',
+        'Cache-Control': 'no-cache',
+    })
+    with urlopen(request, timeout=30) as res:
         require(res.geturl() == SITE + path and res.status == 200, 'Unexpected response for ' + path)
         body = res.read(32 * 1024 * 1024)
         require(len(body) < 32 * 1024 * 1024, 'File too large')

@@ -219,7 +219,7 @@
     "list_price_basis": "launch",
     "launch_month": "2025-04",
     "list_price_source": "https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299",
-    "list_price_checked": "2026-12-09",
+    "list_price_checked": "2026-12-16",
     "spec_checked": "2026-11-14",
     "spec_source": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5060-family/",
     "page": "https://buyaihardware.com/hardware/rtx-5060-ti-16gb"
@@ -244,7 +244,7 @@
     "list_price_basis": "launch",
     "launch_month": "2025-01",
     "list_price_source": "https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics",
-    "list_price_checked": "2026-12-09",
+    "list_price_checked": "2026-12-16",
     "spec_checked": "2026-11-14",
     "spec_source": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/",
     "page": "https://buyaihardware.com/hardware/rtx-5070-ti"
@@ -919,7 +919,7 @@
     "list_price_basis": "launch",
     "launch_month": "2025-01",
     "list_price_source": "https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics",
-    "list_price_checked": "2026-12-09",
+    "list_price_checked": "2026-12-16",
     "spec_checked": "2026-11-16",
     "spec_source": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/",
     "page": "https://buyaihardware.com/hardware/rtx-5070"

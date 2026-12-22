@@ -94,7 +94,7 @@
     "list_price_basis": null,
     "launch_month": null,
     "list_price_source": "https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc",
-    "list_price_checked": "2026-12-07",
+    "list_price_checked": "2026-12-22",
     "spec_checked": "2026-11-11",
     "spec_source": "https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc",
     "page": "https://buyaihardware.com/hardware/minisforum-ms-s1-max"
@@ -494,7 +494,7 @@
     "list_price_basis": null,
     "launch_month": null,
     "list_price_source": "https://www.apple.com/shop/buy-mac/mac-studio/m5-max-chip-18-core-cpu-40-core-gpu-128gb-memory-512gb-storage",
-    "list_price_checked": "2026-12-14",
+    "list_price_checked": "2026-12-22",
     "spec_checked": "2026-11-14",
     "spec_source": "https://www.apple.com/mac-studio/specs/",
     "page": "https://buyaihardware.com/hardware/mac-studio-m5-max-128gb"
@@ -519,7 +519,7 @@
     "list_price_basis": null,
     "launch_month": null,
     "list_price_source": "https://www.apple.com/shop/buy-mac/mac-studio/m5-ultra-chip-36-core-cpu-80-core-gpu-256gb-memory-1tb-storage",
-    "list_price_checked": "2026-12-14",
+    "list_price_checked": "2026-12-22",
     "spec_checked": "2026-11-14",
     "spec_source": "https://www.apple.com/mac-studio/specs/",
     "page": "https://buyaihardware.com/hardware/mac-studio-m5-ultra-256gb"
@@ -544,7 +544,7 @@
     "list_price_basis": null,
     "launch_month": null,
     "list_price_source": "https://www.apple.com/shop/buy-mac/mac-studio/m5-ultra-chip-36-core-cpu-80-core-gpu-512gb-memory-1tb-storage",
-    "list_price_checked": "2026-12-14",
+    "list_price_checked": "2026-12-22",
     "spec_checked": "2026-11-14",
     "spec_source": "https://www.apple.com/mac-studio/specs/",
     "page": "https://buyaihardware.com/hardware/mac-studio-m5-ultra-512gb"
@@ -569,7 +569,7 @@
     "list_price_basis": null,
     "launch_month": null,
     "list_price_source": "https://www.apple.com/shop/buy-mac/mac-mini/m5-pro-chip-18-core-cpu-20-core-gpu-64gb-memory-512gb-storage",
-    "list_price_checked": "2026-12-14",
+    "list_price_checked": "2026-12-22",
     "spec_checked": "2026-11-14",
     "spec_source": "https://www.apple.com/mac-mini/specs/",
     "page": "https://buyaihardware.com/hardware/mac-mini-m5-pro-64gb"

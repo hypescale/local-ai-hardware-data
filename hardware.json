@@ -740,11 +740,11 @@
     "bandwidth_gb_s": 273,
     "bandwidth_source": "https://delltechnologies.com/asset/en-us/products/workstations/technical-support/dell-pro-max-with-gb10-workstation-brochure-and-spec-sheet.pdf.external",
     "bandwidth_checked": "2026-11-16",
-    "list_price_usd": 7901,
+    "list_price_usd": 8111,
     "list_price_basis": null,
     "launch_month": null,
     "list_price_source": "https://www.dell.com/en-us/shop/Workstation/spd/DellProMaxwithGB10FCM1253/fcm1253_reg_01",
-    "list_price_checked": "2026-11-27",
+    "list_price_checked": "2026-12-27",
     "spec_checked": "2026-11-14",
     "spec_source": "https://www.dell.com/en-us/shop/Workstation/spd/DellProMaxwithGB10FCM1253/fcm1253_reg_01",
     "page": "https://buyaihardware.com/hardware/dell-pro-max-gb10"
@@ -1094,7 +1094,7 @@
     "list_price_basis": null,
     "launch_month": null,
     "list_price_source": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellcreatoreditiondesktopdm1273",
-    "list_price_checked": "2026-11-27",
+    "list_price_checked": "2026-12-27",
     "spec_checked": "2026-11-23",
     "spec_source": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellcreatoreditiondesktopdm1273",
     "page": "https://buyaihardware.com/hardware/dell-creator-edition-desktop"
